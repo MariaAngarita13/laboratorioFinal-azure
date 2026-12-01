@@ -1,0 +1,5 @@
+ambito,franja,n,p50_ms,p95_ms,pct_409,pct_5xx
+POST /api/enrollments,pico,3820,368.0,1069.0,7.23,1.36
+POST /api/enrollments,normal,21572,153.0,281.0,32.06,0.1
+todas las peticiones,pico,5248,308.0,966.0,5.26,0.99
+todas las peticiones,normal,423618,68.0,201.0,1.63,0.01

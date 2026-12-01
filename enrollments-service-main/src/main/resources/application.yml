@@ -1,0 +1,63 @@
+server:
+  port: ${SERVER_PORT:8083}
+  error:
+    include-message: always
+    include-binding-errors: always
+
+spring:
+  application:
+    name: enrollments-service
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:enrollments_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+    defer-datasource-initialization: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+
+# Módulos que Inscripciones consulta antes de escribir (B1). timeout 2 s, 1 reintento.
+clients:
+  students:
+    url: ${STUDENTS_SERVICE_URL:http://localhost:8081}
+  subjects:
+    url: ${SUBJECTS_SERVICE_URL:http://localhost:8082}
+  timeout-ms: ${CLIENTS_TIMEOUT_MS:2000}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui/index.html
+    operations-sorter: method
+    tags-sorter: alpha
+
+# Datalake de peticiones (guía "Guardar las transacciones del back en Parquet")
+datalake:
+  log:
+    service: inscripciones            # nombre con el que aparece en el datalake (partición service=)
+    raw-dir: ${LOG_RAW_DIR:}   # carpeta donde se escribe el JSONL; vacío = solo salida estándar
+    stdout: ${LOG_STDOUT:true}

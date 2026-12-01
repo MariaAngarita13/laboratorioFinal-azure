@@ -1,0 +1,6352 @@
+{
+ "meta": {
+  "fuente": "datalake_sim/lake (Parquet, DuckDB)",
+  "desde": "2026-02-01",
+  "hasta": "2026-08-01",
+  "filas": 1086473,
+  "dias": 182,
+  "generado": "2026-12-01 04:53 UTC",
+  "umbral_pico_rpm": 100,
+  "capacidad_rpm": 150,
+  "estudiantes": 3000
+ },
+ "trafico": [
+  {
+   "fecha": "2026-02-01",
+   "service": "auth",
+   "peticiones": 16
+  },
+  {
+   "fecha": "2026-02-01",
+   "service": "estudiantes",
+   "peticiones": 10
+  },
+  {
+   "fecha": "2026-02-01",
+   "service": "gateway",
+   "peticiones": 62
+  },
+  {
+   "fecha": "2026-02-01",
+   "service": "inscripciones",
+   "peticiones": 8
+  },
+  {
+   "fecha": "2026-02-01",
+   "service": "materias",
+   "peticiones": 23
+  },
+  {
+   "fecha": "2026-02-02",
+   "service": "auth",
+   "peticiones": 69
+  },
+  {
+   "fecha": "2026-02-02",
+   "service": "estudiantes",
+   "peticiones": 42
+  },
+  {
+   "fecha": "2026-02-02",
+   "service": "gateway",
+   "peticiones": 294
+  },
+  {
+   "fecha": "2026-02-02",
+   "service": "inscripciones",
+   "peticiones": 39
+  },
+  {
+   "fecha": "2026-02-02",
+   "service": "materias",
+   "peticiones": 124
+  },
+  {
+   "fecha": "2026-02-03",
+   "service": "auth",
+   "peticiones": 89
+  },
+  {
+   "fecha": "2026-02-03",
+   "service": "estudiantes",
+   "peticiones": 56
+  },
+  {
+   "fecha": "2026-02-03",
+   "service": "gateway",
+   "peticiones": 401
+  },
+  {
+   "fecha": "2026-02-03",
+   "service": "inscripciones",
+   "peticiones": 42
+  },
+  {
+   "fecha": "2026-02-03",
+   "service": "materias",
+   "peticiones": 193
+  },
+  {
+   "fecha": "2026-02-04",
+   "service": "auth",
+   "peticiones": 99
+  },
+  {
+   "fecha": "2026-02-04",
+   "service": "estudiantes",
+   "peticiones": 65
+  },
+  {
+   "fecha": "2026-02-04",
+   "service": "gateway",
+   "peticiones": 414
+  },
+  {
+   "fecha": "2026-02-04",
+   "service": "inscripciones",
+   "peticiones": 57
+  },
+  {
+   "fecha": "2026-02-04",
+   "service": "materias",
+   "peticiones": 171
+  },
+  {
+   "fecha": "2026-02-05",
+   "service": "auth",
+   "peticiones": 74
+  },
+  {
+   "fecha": "2026-02-05",
+   "service": "estudiantes",
+   "peticiones": 52
+  },
+  {
+   "fecha": "2026-02-05",
+   "service": "gateway",
+   "peticiones": 301
+  },
+  {
+   "fecha": "2026-02-05",
+   "service": "inscripciones",
+   "peticiones": 40
+  },
+  {
+   "fecha": "2026-02-05",
+   "service": "materias",
+   "peticiones": 122
+  },
+  {
+   "fecha": "2026-02-06",
+   "service": "auth",
+   "peticiones": 60
+  },
+  {
+   "fecha": "2026-02-06",
+   "service": "estudiantes",
+   "peticiones": 38
+  },
+  {
+   "fecha": "2026-02-06",
+   "service": "gateway",
+   "peticiones": 227
+  },
+  {
+   "fecha": "2026-02-06",
+   "service": "inscripciones",
+   "peticiones": 32
+  },
+  {
+   "fecha": "2026-02-06",
+   "service": "materias",
+   "peticiones": 87
+  },
+  {
+   "fecha": "2026-02-07",
+   "service": "auth",
+   "peticiones": 53
+  },
+  {
+   "fecha": "2026-02-07",
+   "service": "estudiantes",
+   "peticiones": 44
+  },
+  {
+   "fecha": "2026-02-07",
+   "service": "gateway",
+   "peticiones": 220
+  },
+  {
+   "fecha": "2026-02-07",
+   "service": "inscripciones",
+   "peticiones": 36
+  },
+  {
+   "fecha": "2026-02-07",
+   "service": "materias",
+   "peticiones": 80
+  },
+  {
+   "fecha": "2026-02-08",
+   "service": "auth",
+   "peticiones": 29
+  },
+  {
+   "fecha": "2026-02-08",
+   "service": "estudiantes",
+   "peticiones": 16
+  },
+  {
+   "fecha": "2026-02-08",
+   "service": "gateway",
+   "peticiones": 105
+  },
+  {
+   "fecha": "2026-02-08",
+   "service": "inscripciones",
+   "peticiones": 11
+  },
+  {
+   "fecha": "2026-02-08",
+   "service": "materias",
+   "peticiones": 37
+  },
+  {
+   "fecha": "2026-02-09",
+   "service": "auth",
+   "peticiones": 2026
+  },
+  {
+   "fecha": "2026-02-09",
+   "service": "estudiantes",
+   "peticiones": 8767
+  },
+  {
+   "fecha": "2026-02-09",
+   "service": "gateway",
+   "peticiones": 13762
+  },
+  {
+   "fecha": "2026-02-09",
+   "service": "inscripciones",
+   "peticiones": 9078
+  },
+  {
+   "fecha": "2026-02-09",
+   "service": "materias",
+   "peticiones": 9570
+  },
+  {
+   "fecha": "2026-02-10",
+   "service": "auth",
+   "peticiones": 979
+  },
+  {
+   "fecha": "2026-02-10",
+   "service": "estudiantes",
+   "peticiones": 2645
+  },
+  {
+   "fecha": "2026-02-10",
+   "service": "gateway",
+   "peticiones": 5539
+  },
+  {
+   "fecha": "2026-02-10",
+   "service": "inscripciones",
+   "peticiones": 2604
+  },
+  {
+   "fecha": "2026-02-10",
+   "service": "materias",
+   "peticiones": 3714
+  },
+  {
+   "fecha": "2026-02-11",
+   "service": "auth",
+   "peticiones": 824
+  },
+  {
+   "fecha": "2026-02-11",
+   "service": "estudiantes",
+   "peticiones": 1683
+  },
+  {
+   "fecha": "2026-02-11",
+   "service": "gateway",
+   "peticiones": 4105
+  },
+  {
+   "fecha": "2026-02-11",
+   "service": "inscripciones",
+   "peticiones": 1628
+  },
+  {
+   "fecha": "2026-02-11",
+   "service": "materias",
+   "peticiones": 2625
+  },
+  {
+   "fecha": "2026-02-12",
+   "service": "auth",
+   "peticiones": 844
+  },
+  {
+   "fecha": "2026-02-12",
+   "service": "estudiantes",
+   "peticiones": 1992
+  },
+  {
+   "fecha": "2026-02-12",
+   "service": "gateway",
+   "peticiones": 4363
+  },
+  {
+   "fecha": "2026-02-12",
+   "service": "inscripciones",
+   "peticiones": 1915
+  },
+  {
+   "fecha": "2026-02-12",
+   "service": "materias",
+   "peticiones": 2878
+  },
+  {
+   "fecha": "2026-02-13",
+   "service": "auth",
+   "peticiones": 1250
+  },
+  {
+   "fecha": "2026-02-13",
+   "service": "estudiantes",
+   "peticiones": 5775
+  },
+  {
+   "fecha": "2026-02-13",
+   "service": "gateway",
+   "peticiones": 9059
+  },
+  {
+   "fecha": "2026-02-13",
+   "service": "inscripciones",
+   "peticiones": 5805
+  },
+  {
+   "fecha": "2026-02-13",
+   "service": "materias",
+   "peticiones": 6807
+  },
+  {
+   "fecha": "2026-02-14",
+   "service": "auth",
+   "peticiones": 310
+  },
+  {
+   "fecha": "2026-02-14",
+   "service": "estudiantes",
+   "peticiones": 190
+  },
+  {
+   "fecha": "2026-02-14",
+   "service": "gateway",
+   "peticiones": 1191
+  },
+  {
+   "fecha": "2026-02-14",
+   "service": "inscripciones",
+   "peticiones": 162
+  },
+  {
+   "fecha": "2026-02-14",
+   "service": "materias",
+   "peticiones": 728
+  },
+  {
+   "fecha": "2026-02-15",
+   "service": "auth",
+   "peticiones": 233
+  },
+  {
+   "fecha": "2026-02-15",
+   "service": "estudiantes",
+   "peticiones": 157
+  },
+  {
+   "fecha": "2026-02-15",
+   "service": "gateway",
+   "peticiones": 930
+  },
+  {
+   "fecha": "2026-02-15",
+   "service": "inscripciones",
+   "peticiones": 124
+  },
+  {
+   "fecha": "2026-02-15",
+   "service": "materias",
+   "peticiones": 568
+  },
+  {
+   "fecha": "2026-02-16",
+   "service": "auth",
+   "peticiones": 704
+  },
+  {
+   "fecha": "2026-02-16",
+   "service": "estudiantes",
+   "peticiones": 652
+  },
+  {
+   "fecha": "2026-02-16",
+   "service": "gateway",
+   "peticiones": 2765
+  },
+  {
+   "fecha": "2026-02-16",
+   "service": "inscripciones",
+   "peticiones": 945
+  },
+  {
+   "fecha": "2026-02-16",
+   "service": "materias",
+   "peticiones": 1605
+  },
+  {
+   "fecha": "2026-02-17",
+   "service": "auth",
+   "peticiones": 883
+  },
+  {
+   "fecha": "2026-02-17",
+   "service": "estudiantes",
+   "peticiones": 972
+  },
+  {
+   "fecha": "2026-02-17",
+   "service": "gateway",
+   "peticiones": 3511
+  },
+  {
+   "fecha": "2026-02-17",
+   "service": "inscripciones",
+   "peticiones": 1349
+  },
+  {
+   "fecha": "2026-02-17",
+   "service": "materias",
+   "peticiones": 2106
+  },
+  {
+   "fecha": "2026-02-18",
+   "service": "auth",
+   "peticiones": 853
+  },
+  {
+   "fecha": "2026-02-18",
+   "service": "estudiantes",
+   "peticiones": 887
+  },
+  {
+   "fecha": "2026-02-18",
+   "service": "gateway",
+   "peticiones": 3332
+  },
+  {
+   "fecha": "2026-02-18",
+   "service": "inscripciones",
+   "peticiones": 1273
+  },
+  {
+   "fecha": "2026-02-18",
+   "service": "materias",
+   "peticiones": 1967
+  },
+  {
+   "fecha": "2026-02-19",
+   "service": "auth",
+   "peticiones": 775
+  },
+  {
+   "fecha": "2026-02-19",
+   "service": "estudiantes",
+   "peticiones": 770
+  },
+  {
+   "fecha": "2026-02-19",
+   "service": "gateway",
+   "peticiones": 3012
+  },
+  {
+   "fecha": "2026-02-19",
+   "service": "inscripciones",
+   "peticiones": 1131
+  },
+  {
+   "fecha": "2026-02-19",
+   "service": "materias",
+   "peticiones": 1786
+  },
+  {
+   "fecha": "2026-02-20",
+   "service": "auth",
+   "peticiones": 677
+  },
+  {
+   "fecha": "2026-02-20",
+   "service": "estudiantes",
+   "peticiones": 683
+  },
+  {
+   "fecha": "2026-02-20",
+   "service": "gateway",
+   "peticiones": 2556
+  },
+  {
+   "fecha": "2026-02-20",
+   "service": "inscripciones",
+   "peticiones": 980
+  },
+  {
+   "fecha": "2026-02-20",
+   "service": "materias",
+   "peticiones": 1518
+  },
+  {
+   "fecha": "2026-02-21",
+   "service": "auth",
+   "peticiones": 442
+  },
+  {
+   "fecha": "2026-02-21",
+   "service": "estudiantes",
+   "peticiones": 428
+  },
+  {
+   "fecha": "2026-02-21",
+   "service": "gateway",
+   "peticiones": 1671
+  },
+  {
+   "fecha": "2026-02-21",
+   "service": "inscripciones",
+   "peticiones": 632
+  },
+  {
+   "fecha": "2026-02-21",
+   "service": "materias",
+   "peticiones": 984
+  },
+  {
+   "fecha": "2026-02-22",
+   "service": "auth",
+   "peticiones": 325
+  },
+  {
+   "fecha": "2026-02-22",
+   "service": "estudiantes",
+   "peticiones": 332
+  },
+  {
+   "fecha": "2026-02-22",
+   "service": "gateway",
+   "peticiones": 1222
+  },
+  {
+   "fecha": "2026-02-22",
+   "service": "inscripciones",
+   "peticiones": 490
+  },
+  {
+   "fecha": "2026-02-22",
+   "service": "materias",
+   "peticiones": 702
+  },
+  {
+   "fecha": "2026-02-23",
+   "service": "auth",
+   "peticiones": 725
+  },
+  {
+   "fecha": "2026-02-23",
+   "service": "estudiantes",
+   "peticiones": 676
+  },
+  {
+   "fecha": "2026-02-23",
+   "service": "gateway",
+   "peticiones": 2697
+  },
+  {
+   "fecha": "2026-02-23",
+   "service": "inscripciones",
+   "peticiones": 1003
+  },
+  {
+   "fecha": "2026-02-23",
+   "service": "materias",
+   "peticiones": 1538
+  },
+  {
+   "fecha": "2026-02-24",
+   "service": "auth",
+   "peticiones": 868
+  },
+  {
+   "fecha": "2026-02-24",
+   "service": "estudiantes",
+   "peticiones": 825
+  },
+  {
+   "fecha": "2026-02-24",
+   "service": "gateway",
+   "peticiones": 3297
+  },
+  {
+   "fecha": "2026-02-24",
+   "service": "inscripciones",
+   "peticiones": 1214
+  },
+  {
+   "fecha": "2026-02-24",
+   "service": "materias",
+   "peticiones": 1872
+  },
+  {
+   "fecha": "2026-02-25",
+   "service": "auth",
+   "peticiones": 905
+  },
+  {
+   "fecha": "2026-02-25",
+   "service": "estudiantes",
+   "peticiones": 892
+  },
+  {
+   "fecha": "2026-02-25",
+   "service": "gateway",
+   "peticiones": 3404
+  },
+  {
+   "fecha": "2026-02-25",
+   "service": "inscripciones",
+   "peticiones": 1295
+  },
+  {
+   "fecha": "2026-02-25",
+   "service": "materias",
+   "peticiones": 1943
+  },
+  {
+   "fecha": "2026-02-26",
+   "service": "auth",
+   "peticiones": 830
+  },
+  {
+   "fecha": "2026-02-26",
+   "service": "estudiantes",
+   "peticiones": 798
+  },
+  {
+   "fecha": "2026-02-26",
+   "service": "gateway",
+   "peticiones": 3069
+  },
+  {
+   "fecha": "2026-02-26",
+   "service": "inscripciones",
+   "peticiones": 1138
+  },
+  {
+   "fecha": "2026-02-26",
+   "service": "materias",
+   "peticiones": 1758
+  },
+  {
+   "fecha": "2026-02-27",
+   "service": "auth",
+   "peticiones": 754
+  },
+  {
+   "fecha": "2026-02-27",
+   "service": "estudiantes",
+   "peticiones": 745
+  },
+  {
+   "fecha": "2026-02-27",
+   "service": "gateway",
+   "peticiones": 2929
+  },
+  {
+   "fecha": "2026-02-27",
+   "service": "inscripciones",
+   "peticiones": 1104
+  },
+  {
+   "fecha": "2026-02-27",
+   "service": "materias",
+   "peticiones": 1687
+  },
+  {
+   "fecha": "2026-02-28",
+   "service": "auth",
+   "peticiones": 406
+  },
+  {
+   "fecha": "2026-02-28",
+   "service": "estudiantes",
+   "peticiones": 414
+  },
+  {
+   "fecha": "2026-02-28",
+   "service": "gateway",
+   "peticiones": 1518
+  },
+  {
+   "fecha": "2026-02-28",
+   "service": "inscripciones",
+   "peticiones": 582
+  },
+  {
+   "fecha": "2026-02-28",
+   "service": "materias",
+   "peticiones": 863
+  },
+  {
+   "fecha": "2026-03-01",
+   "service": "auth",
+   "peticiones": 344
+  },
+  {
+   "fecha": "2026-03-01",
+   "service": "estudiantes",
+   "peticiones": 317
+  },
+  {
+   "fecha": "2026-03-01",
+   "service": "gateway",
+   "peticiones": 1282
+  },
+  {
+   "fecha": "2026-03-01",
+   "service": "inscripciones",
+   "peticiones": 466
+  },
+  {
+   "fecha": "2026-03-01",
+   "service": "materias",
+   "peticiones": 717
+  },
+  {
+   "fecha": "2026-03-02",
+   "service": "auth",
+   "peticiones": 470
+  },
+  {
+   "fecha": "2026-03-02",
+   "service": "estudiantes",
+   "peticiones": 363
+  },
+  {
+   "fecha": "2026-03-02",
+   "service": "gateway",
+   "peticiones": 1783
+  },
+  {
+   "fecha": "2026-03-02",
+   "service": "inscripciones",
+   "peticiones": 584
+  },
+  {
+   "fecha": "2026-03-02",
+   "service": "materias",
+   "peticiones": 1101
+  },
+  {
+   "fecha": "2026-03-03",
+   "service": "auth",
+   "peticiones": 525
+  },
+  {
+   "fecha": "2026-03-03",
+   "service": "estudiantes",
+   "peticiones": 341
+  },
+  {
+   "fecha": "2026-03-03",
+   "service": "gateway",
+   "peticiones": 1937
+  },
+  {
+   "fecha": "2026-03-03",
+   "service": "inscripciones",
+   "peticiones": 608
+  },
+  {
+   "fecha": "2026-03-03",
+   "service": "materias",
+   "peticiones": 1170
+  },
+  {
+   "fecha": "2026-03-04",
+   "service": "auth",
+   "peticiones": 525
+  },
+  {
+   "fecha": "2026-03-04",
+   "service": "estudiantes",
+   "peticiones": 387
+  },
+  {
+   "fecha": "2026-03-04",
+   "service": "gateway",
+   "peticiones": 2017
+  },
+  {
+   "fecha": "2026-03-04",
+   "service": "inscripciones",
+   "peticiones": 639
+  },
+  {
+   "fecha": "2026-03-04",
+   "service": "materias",
+   "peticiones": 1282
+  },
+  {
+   "fecha": "2026-03-05",
+   "service": "auth",
+   "peticiones": 531
+  },
+  {
+   "fecha": "2026-03-05",
+   "service": "estudiantes",
+   "peticiones": 383
+  },
+  {
+   "fecha": "2026-03-05",
+   "service": "gateway",
+   "peticiones": 2030
+  },
+  {
+   "fecha": "2026-03-05",
+   "service": "inscripciones",
+   "peticiones": 620
+  },
+  {
+   "fecha": "2026-03-05",
+   "service": "materias",
+   "peticiones": 1291
+  },
+  {
+   "fecha": "2026-03-06",
+   "service": "auth",
+   "peticiones": 440
+  },
+  {
+   "fecha": "2026-03-06",
+   "service": "estudiantes",
+   "peticiones": 310
+  },
+  {
+   "fecha": "2026-03-06",
+   "service": "gateway",
+   "peticiones": 1692
+  },
+  {
+   "fecha": "2026-03-06",
+   "service": "inscripciones",
+   "peticiones": 527
+  },
+  {
+   "fecha": "2026-03-06",
+   "service": "materias",
+   "peticiones": 1074
+  },
+  {
+   "fecha": "2026-03-07",
+   "service": "auth",
+   "peticiones": 267
+  },
+  {
+   "fecha": "2026-03-07",
+   "service": "estudiantes",
+   "peticiones": 190
+  },
+  {
+   "fecha": "2026-03-07",
+   "service": "gateway",
+   "peticiones": 1002
+  },
+  {
+   "fecha": "2026-03-07",
+   "service": "inscripciones",
+   "peticiones": 294
+  },
+  {
+   "fecha": "2026-03-07",
+   "service": "materias",
+   "peticiones": 664
+  },
+  {
+   "fecha": "2026-03-08",
+   "service": "auth",
+   "peticiones": 207
+  },
+  {
+   "fecha": "2026-03-08",
+   "service": "estudiantes",
+   "peticiones": 150
+  },
+  {
+   "fecha": "2026-03-08",
+   "service": "gateway",
+   "peticiones": 791
+  },
+  {
+   "fecha": "2026-03-08",
+   "service": "inscripciones",
+   "peticiones": 259
+  },
+  {
+   "fecha": "2026-03-08",
+   "service": "materias",
+   "peticiones": 509
+  },
+  {
+   "fecha": "2026-03-09",
+   "service": "auth",
+   "peticiones": 485
+  },
+  {
+   "fecha": "2026-03-09",
+   "service": "estudiantes",
+   "peticiones": 330
+  },
+  {
+   "fecha": "2026-03-09",
+   "service": "gateway",
+   "peticiones": 1816
+  },
+  {
+   "fecha": "2026-03-09",
+   "service": "inscripciones",
+   "peticiones": 575
+  },
+  {
+   "fecha": "2026-03-09",
+   "service": "materias",
+   "peticiones": 1111
+  },
+  {
+   "fecha": "2026-03-10",
+   "service": "auth",
+   "peticiones": 522
+  },
+  {
+   "fecha": "2026-03-10",
+   "service": "estudiantes",
+   "peticiones": 365
+  },
+  {
+   "fecha": "2026-03-10",
+   "service": "gateway",
+   "peticiones": 1988
+  },
+  {
+   "fecha": "2026-03-10",
+   "service": "inscripciones",
+   "peticiones": 607
+  },
+  {
+   "fecha": "2026-03-10",
+   "service": "materias",
+   "peticiones": 1237
+  },
+  {
+   "fecha": "2026-03-11",
+   "service": "auth",
+   "peticiones": 562
+  },
+  {
+   "fecha": "2026-03-11",
+   "service": "estudiantes",
+   "peticiones": 366
+  },
+  {
+   "fecha": "2026-03-11",
+   "service": "gateway",
+   "peticiones": 2094
+  },
+  {
+   "fecha": "2026-03-11",
+   "service": "inscripciones",
+   "peticiones": 658
+  },
+  {
+   "fecha": "2026-03-11",
+   "service": "materias",
+   "peticiones": 1266
+  },
+  {
+   "fecha": "2026-03-12",
+   "service": "auth",
+   "peticiones": 531
+  },
+  {
+   "fecha": "2026-03-12",
+   "service": "estudiantes",
+   "peticiones": 353
+  },
+  {
+   "fecha": "2026-03-12",
+   "service": "gateway",
+   "peticiones": 2026
+  },
+  {
+   "fecha": "2026-03-12",
+   "service": "inscripciones",
+   "peticiones": 626
+  },
+  {
+   "fecha": "2026-03-12",
+   "service": "materias",
+   "peticiones": 1220
+  },
+  {
+   "fecha": "2026-03-13",
+   "service": "auth",
+   "peticiones": 424
+  },
+  {
+   "fecha": "2026-03-13",
+   "service": "estudiantes",
+   "peticiones": 321
+  },
+  {
+   "fecha": "2026-03-13",
+   "service": "gateway",
+   "peticiones": 1621
+  },
+  {
+   "fecha": "2026-03-13",
+   "service": "inscripciones",
+   "peticiones": 537
+  },
+  {
+   "fecha": "2026-03-13",
+   "service": "materias",
+   "peticiones": 1036
+  },
+  {
+   "fecha": "2026-03-14",
+   "service": "auth",
+   "peticiones": 288
+  },
+  {
+   "fecha": "2026-03-14",
+   "service": "estudiantes",
+   "peticiones": 210
+  },
+  {
+   "fecha": "2026-03-14",
+   "service": "gateway",
+   "peticiones": 1086
+  },
+  {
+   "fecha": "2026-03-14",
+   "service": "inscripciones",
+   "peticiones": 336
+  },
+  {
+   "fecha": "2026-03-14",
+   "service": "materias",
+   "peticiones": 683
+  },
+  {
+   "fecha": "2026-03-15",
+   "service": "auth",
+   "peticiones": 223
+  },
+  {
+   "fecha": "2026-03-15",
+   "service": "estudiantes",
+   "peticiones": 170
+  },
+  {
+   "fecha": "2026-03-15",
+   "service": "gateway",
+   "peticiones": 847
+  },
+  {
+   "fecha": "2026-03-15",
+   "service": "inscripciones",
+   "peticiones": 259
+  },
+  {
+   "fecha": "2026-03-15",
+   "service": "materias",
+   "peticiones": 549
+  },
+  {
+   "fecha": "2026-03-16",
+   "service": "auth",
+   "peticiones": 475
+  },
+  {
+   "fecha": "2026-03-16",
+   "service": "estudiantes",
+   "peticiones": 297
+  },
+  {
+   "fecha": "2026-03-16",
+   "service": "gateway",
+   "peticiones": 1782
+  },
+  {
+   "fecha": "2026-03-16",
+   "service": "inscripciones",
+   "peticiones": 525
+  },
+  {
+   "fecha": "2026-03-16",
+   "service": "materias",
+   "peticiones": 1054
+  },
+  {
+   "fecha": "2026-03-17",
+   "service": "auth",
+   "peticiones": 508
+  },
+  {
+   "fecha": "2026-03-17",
+   "service": "estudiantes",
+   "peticiones": 373
+  },
+  {
+   "fecha": "2026-03-17",
+   "service": "gateway",
+   "peticiones": 2006
+  },
+  {
+   "fecha": "2026-03-17",
+   "service": "inscripciones",
+   "peticiones": 611
+  },
+  {
+   "fecha": "2026-03-17",
+   "service": "materias",
+   "peticiones": 1284
+  },
+  {
+   "fecha": "2026-03-18",
+   "service": "auth",
+   "peticiones": 523
+  },
+  {
+   "fecha": "2026-03-18",
+   "service": "estudiantes",
+   "peticiones": 361
+  },
+  {
+   "fecha": "2026-03-18",
+   "service": "gateway",
+   "peticiones": 1963
+  },
+  {
+   "fecha": "2026-03-18",
+   "service": "inscripciones",
+   "peticiones": 597
+  },
+  {
+   "fecha": "2026-03-18",
+   "service": "materias",
+   "peticiones": 1190
+  },
+  {
+   "fecha": "2026-03-19",
+   "service": "auth",
+   "peticiones": 550
+  },
+  {
+   "fecha": "2026-03-19",
+   "service": "estudiantes",
+   "peticiones": 370
+  },
+  {
+   "fecha": "2026-03-19",
+   "service": "gateway",
+   "peticiones": 2086
+  },
+  {
+   "fecha": "2026-03-19",
+   "service": "inscripciones",
+   "peticiones": 625
+  },
+  {
+   "fecha": "2026-03-19",
+   "service": "materias",
+   "peticiones": 1269
+  },
+  {
+   "fecha": "2026-03-20",
+   "service": "auth",
+   "peticiones": 452
+  },
+  {
+   "fecha": "2026-03-20",
+   "service": "estudiantes",
+   "peticiones": 344
+  },
+  {
+   "fecha": "2026-03-20",
+   "service": "gateway",
+   "peticiones": 1749
+  },
+  {
+   "fecha": "2026-03-20",
+   "service": "inscripciones",
+   "peticiones": 573
+  },
+  {
+   "fecha": "2026-03-20",
+   "service": "materias",
+   "peticiones": 1094
+  },
+  {
+   "fecha": "2026-03-21",
+   "service": "auth",
+   "peticiones": 291
+  },
+  {
+   "fecha": "2026-03-21",
+   "service": "estudiantes",
+   "peticiones": 231
+  },
+  {
+   "fecha": "2026-03-21",
+   "service": "gateway",
+   "peticiones": 1123
+  },
+  {
+   "fecha": "2026-03-21",
+   "service": "inscripciones",
+   "peticiones": 371
+  },
+  {
+   "fecha": "2026-03-21",
+   "service": "materias",
+   "peticiones": 725
+  },
+  {
+   "fecha": "2026-03-22",
+   "service": "auth",
+   "peticiones": 190
+  },
+  {
+   "fecha": "2026-03-22",
+   "service": "estudiantes",
+   "peticiones": 121
+  },
+  {
+   "fecha": "2026-03-22",
+   "service": "gateway",
+   "peticiones": 684
+  },
+  {
+   "fecha": "2026-03-22",
+   "service": "inscripciones",
+   "peticiones": 214
+  },
+  {
+   "fecha": "2026-03-22",
+   "service": "materias",
+   "peticiones": 414
+  },
+  {
+   "fecha": "2026-03-23",
+   "service": "auth",
+   "peticiones": 467
+  },
+  {
+   "fecha": "2026-03-23",
+   "service": "estudiantes",
+   "peticiones": 309
+  },
+  {
+   "fecha": "2026-03-23",
+   "service": "gateway",
+   "peticiones": 1704
+  },
+  {
+   "fecha": "2026-03-23",
+   "service": "inscripciones",
+   "peticiones": 496
+  },
+  {
+   "fecha": "2026-03-23",
+   "service": "materias",
+   "peticiones": 1092
+  },
+  {
+   "fecha": "2026-03-24",
+   "service": "auth",
+   "peticiones": 516
+  },
+  {
+   "fecha": "2026-03-24",
+   "service": "estudiantes",
+   "peticiones": 359
+  },
+  {
+   "fecha": "2026-03-24",
+   "service": "gateway",
+   "peticiones": 1942
+  },
+  {
+   "fecha": "2026-03-24",
+   "service": "inscripciones",
+   "peticiones": 645
+  },
+  {
+   "fecha": "2026-03-24",
+   "service": "materias",
+   "peticiones": 1202
+  },
+  {
+   "fecha": "2026-03-25",
+   "service": "auth",
+   "peticiones": 550
+  },
+  {
+   "fecha": "2026-03-25",
+   "service": "estudiantes",
+   "peticiones": 394
+  },
+  {
+   "fecha": "2026-03-25",
+   "service": "gateway",
+   "peticiones": 2078
+  },
+  {
+   "fecha": "2026-03-25",
+   "service": "inscripciones",
+   "peticiones": 621
+  },
+  {
+   "fecha": "2026-03-25",
+   "service": "materias",
+   "peticiones": 1339
+  },
+  {
+   "fecha": "2026-03-26",
+   "service": "auth",
+   "peticiones": 483
+  },
+  {
+   "fecha": "2026-03-26",
+   "service": "estudiantes",
+   "peticiones": 362
+  },
+  {
+   "fecha": "2026-03-26",
+   "service": "gateway",
+   "peticiones": 1874
+  },
+  {
+   "fecha": "2026-03-26",
+   "service": "inscripciones",
+   "peticiones": 580
+  },
+  {
+   "fecha": "2026-03-26",
+   "service": "materias",
+   "peticiones": 1199
+  },
+  {
+   "fecha": "2026-03-27",
+   "service": "auth",
+   "peticiones": 455
+  },
+  {
+   "fecha": "2026-03-27",
+   "service": "estudiantes",
+   "peticiones": 349
+  },
+  {
+   "fecha": "2026-03-27",
+   "service": "gateway",
+   "peticiones": 1744
+  },
+  {
+   "fecha": "2026-03-27",
+   "service": "inscripciones",
+   "peticiones": 556
+  },
+  {
+   "fecha": "2026-03-27",
+   "service": "materias",
+   "peticiones": 1126
+  },
+  {
+   "fecha": "2026-03-28",
+   "service": "auth",
+   "peticiones": 257
+  },
+  {
+   "fecha": "2026-03-28",
+   "service": "estudiantes",
+   "peticiones": 189
+  },
+  {
+   "fecha": "2026-03-28",
+   "service": "gateway",
+   "peticiones": 958
+  },
+  {
+   "fecha": "2026-03-28",
+   "service": "inscripciones",
+   "peticiones": 305
+  },
+  {
+   "fecha": "2026-03-28",
+   "service": "materias",
+   "peticiones": 609
+  },
+  {
+   "fecha": "2026-03-29",
+   "service": "auth",
+   "peticiones": 182
+  },
+  {
+   "fecha": "2026-03-29",
+   "service": "estudiantes",
+   "peticiones": 109
+  },
+  {
+   "fecha": "2026-03-29",
+   "service": "gateway",
+   "peticiones": 658
+  },
+  {
+   "fecha": "2026-03-29",
+   "service": "inscripciones",
+   "peticiones": 190
+  },
+  {
+   "fecha": "2026-03-29",
+   "service": "materias",
+   "peticiones": 419
+  },
+  {
+   "fecha": "2026-03-30",
+   "service": "auth",
+   "peticiones": 986
+  },
+  {
+   "fecha": "2026-03-30",
+   "service": "estudiantes",
+   "peticiones": 876
+  },
+  {
+   "fecha": "2026-03-30",
+   "service": "gateway",
+   "peticiones": 3830
+  },
+  {
+   "fecha": "2026-03-30",
+   "service": "inscripciones",
+   "peticiones": 1681
+  },
+  {
+   "fecha": "2026-03-30",
+   "service": "materias",
+   "peticiones": 2472
+  },
+  {
+   "fecha": "2026-03-31",
+   "service": "auth",
+   "peticiones": 1233
+  },
+  {
+   "fecha": "2026-03-31",
+   "service": "estudiantes",
+   "peticiones": 1065
+  },
+  {
+   "fecha": "2026-03-31",
+   "service": "gateway",
+   "peticiones": 4834
+  },
+  {
+   "fecha": "2026-03-31",
+   "service": "inscripciones",
+   "peticiones": 2154
+  },
+  {
+   "fecha": "2026-03-31",
+   "service": "materias",
+   "peticiones": 3047
+  },
+  {
+   "fecha": "2026-04-01",
+   "service": "auth",
+   "peticiones": 1167
+  },
+  {
+   "fecha": "2026-04-01",
+   "service": "estudiantes",
+   "peticiones": 996
+  },
+  {
+   "fecha": "2026-04-01",
+   "service": "gateway",
+   "peticiones": 4503
+  },
+  {
+   "fecha": "2026-04-01",
+   "service": "inscripciones",
+   "peticiones": 1959
+  },
+  {
+   "fecha": "2026-04-01",
+   "service": "materias",
+   "peticiones": 2922
+  },
+  {
+   "fecha": "2026-04-02",
+   "service": "auth",
+   "peticiones": 1116
+  },
+  {
+   "fecha": "2026-04-02",
+   "service": "estudiantes",
+   "peticiones": 966
+  },
+  {
+   "fecha": "2026-04-02",
+   "service": "gateway",
+   "peticiones": 4322
+  },
+  {
+   "fecha": "2026-04-02",
+   "service": "inscripciones",
+   "peticiones": 1894
+  },
+  {
+   "fecha": "2026-04-02",
+   "service": "materias",
+   "peticiones": 2830
+  },
+  {
+   "fecha": "2026-04-03",
+   "service": "auth",
+   "peticiones": 951
+  },
+  {
+   "fecha": "2026-04-03",
+   "service": "estudiantes",
+   "peticiones": 825
+  },
+  {
+   "fecha": "2026-04-03",
+   "service": "gateway",
+   "peticiones": 3668
+  },
+  {
+   "fecha": "2026-04-03",
+   "service": "inscripciones",
+   "peticiones": 1663
+  },
+  {
+   "fecha": "2026-04-03",
+   "service": "materias",
+   "peticiones": 2374
+  },
+  {
+   "fecha": "2026-04-04",
+   "service": "auth",
+   "peticiones": 614
+  },
+  {
+   "fecha": "2026-04-04",
+   "service": "estudiantes",
+   "peticiones": 531
+  },
+  {
+   "fecha": "2026-04-04",
+   "service": "gateway",
+   "peticiones": 2368
+  },
+  {
+   "fecha": "2026-04-04",
+   "service": "inscripciones",
+   "peticiones": 1053
+  },
+  {
+   "fecha": "2026-04-04",
+   "service": "materias",
+   "peticiones": 1527
+  },
+  {
+   "fecha": "2026-04-05",
+   "service": "auth",
+   "peticiones": 401
+  },
+  {
+   "fecha": "2026-04-05",
+   "service": "estudiantes",
+   "peticiones": 374
+  },
+  {
+   "fecha": "2026-04-05",
+   "service": "gateway",
+   "peticiones": 1562
+  },
+  {
+   "fecha": "2026-04-05",
+   "service": "inscripciones",
+   "peticiones": 688
+  },
+  {
+   "fecha": "2026-04-05",
+   "service": "materias",
+   "peticiones": 1038
+  },
+  {
+   "fecha": "2026-04-06",
+   "service": "auth",
+   "peticiones": 1066
+  },
+  {
+   "fecha": "2026-04-06",
+   "service": "estudiantes",
+   "peticiones": 951
+  },
+  {
+   "fecha": "2026-04-06",
+   "service": "gateway",
+   "peticiones": 4092
+  },
+  {
+   "fecha": "2026-04-06",
+   "service": "inscripciones",
+   "peticiones": 1817
+  },
+  {
+   "fecha": "2026-04-06",
+   "service": "materias",
+   "peticiones": 2672
+  },
+  {
+   "fecha": "2026-04-07",
+   "service": "auth",
+   "peticiones": 1304
+  },
+  {
+   "fecha": "2026-04-07",
+   "service": "estudiantes",
+   "peticiones": 1154
+  },
+  {
+   "fecha": "2026-04-07",
+   "service": "gateway",
+   "peticiones": 5017
+  },
+  {
+   "fecha": "2026-04-07",
+   "service": "inscripciones",
+   "peticiones": 2247
+  },
+  {
+   "fecha": "2026-04-07",
+   "service": "materias",
+   "peticiones": 3271
+  },
+  {
+   "fecha": "2026-04-08",
+   "service": "auth",
+   "peticiones": 1173
+  },
+  {
+   "fecha": "2026-04-08",
+   "service": "estudiantes",
+   "peticiones": 1013
+  },
+  {
+   "fecha": "2026-04-08",
+   "service": "gateway",
+   "peticiones": 4567
+  },
+  {
+   "fecha": "2026-04-08",
+   "service": "inscripciones",
+   "peticiones": 2046
+  },
+  {
+   "fecha": "2026-04-08",
+   "service": "materias",
+   "peticiones": 2897
+  },
+  {
+   "fecha": "2026-04-09",
+   "service": "auth",
+   "peticiones": 1068
+  },
+  {
+   "fecha": "2026-04-09",
+   "service": "estudiantes",
+   "peticiones": 967
+  },
+  {
+   "fecha": "2026-04-09",
+   "service": "gateway",
+   "peticiones": 4270
+  },
+  {
+   "fecha": "2026-04-09",
+   "service": "inscripciones",
+   "peticiones": 1946
+  },
+  {
+   "fecha": "2026-04-09",
+   "service": "materias",
+   "peticiones": 2798
+  },
+  {
+   "fecha": "2026-04-10",
+   "service": "auth",
+   "peticiones": 997
+  },
+  {
+   "fecha": "2026-04-10",
+   "service": "estudiantes",
+   "peticiones": 785
+  },
+  {
+   "fecha": "2026-04-10",
+   "service": "gateway",
+   "peticiones": 3678
+  },
+  {
+   "fecha": "2026-04-10",
+   "service": "inscripciones",
+   "peticiones": 1584
+  },
+  {
+   "fecha": "2026-04-10",
+   "service": "materias",
+   "peticiones": 2295
+  },
+  {
+   "fecha": "2026-04-11",
+   "service": "auth",
+   "peticiones": 623
+  },
+  {
+   "fecha": "2026-04-11",
+   "service": "estudiantes",
+   "peticiones": 511
+  },
+  {
+   "fecha": "2026-04-11",
+   "service": "gateway",
+   "peticiones": 2253
+  },
+  {
+   "fecha": "2026-04-11",
+   "service": "inscripciones",
+   "peticiones": 1003
+  },
+  {
+   "fecha": "2026-04-11",
+   "service": "materias",
+   "peticiones": 1392
+  },
+  {
+   "fecha": "2026-04-12",
+   "service": "auth",
+   "peticiones": 444
+  },
+  {
+   "fecha": "2026-04-12",
+   "service": "estudiantes",
+   "peticiones": 390
+  },
+  {
+   "fecha": "2026-04-12",
+   "service": "gateway",
+   "peticiones": 1688
+  },
+  {
+   "fecha": "2026-04-12",
+   "service": "inscripciones",
+   "peticiones": 752
+  },
+  {
+   "fecha": "2026-04-12",
+   "service": "materias",
+   "peticiones": 1094
+  },
+  {
+   "fecha": "2026-04-13",
+   "service": "auth",
+   "peticiones": 548
+  },
+  {
+   "fecha": "2026-04-13",
+   "service": "estudiantes",
+   "peticiones": 434
+  },
+  {
+   "fecha": "2026-04-13",
+   "service": "gateway",
+   "peticiones": 2179
+  },
+  {
+   "fecha": "2026-04-13",
+   "service": "inscripciones",
+   "peticiones": 736
+  },
+  {
+   "fecha": "2026-04-13",
+   "service": "materias",
+   "peticiones": 1366
+  },
+  {
+   "fecha": "2026-04-14",
+   "service": "auth",
+   "peticiones": 574
+  },
+  {
+   "fecha": "2026-04-14",
+   "service": "estudiantes",
+   "peticiones": 406
+  },
+  {
+   "fecha": "2026-04-14",
+   "service": "gateway",
+   "peticiones": 2158
+  },
+  {
+   "fecha": "2026-04-14",
+   "service": "inscripciones",
+   "peticiones": 680
+  },
+  {
+   "fecha": "2026-04-14",
+   "service": "materias",
+   "peticiones": 1365
+  },
+  {
+   "fecha": "2026-04-15",
+   "service": "auth",
+   "peticiones": 556
+  },
+  {
+   "fecha": "2026-04-15",
+   "service": "estudiantes",
+   "peticiones": 384
+  },
+  {
+   "fecha": "2026-04-15",
+   "service": "gateway",
+   "peticiones": 2099
+  },
+  {
+   "fecha": "2026-04-15",
+   "service": "inscripciones",
+   "peticiones": 655
+  },
+  {
+   "fecha": "2026-04-15",
+   "service": "materias",
+   "peticiones": 1313
+  },
+  {
+   "fecha": "2026-04-16",
+   "service": "auth",
+   "peticiones": 499
+  },
+  {
+   "fecha": "2026-04-16",
+   "service": "estudiantes",
+   "peticiones": 343
+  },
+  {
+   "fecha": "2026-04-16",
+   "service": "gateway",
+   "peticiones": 1893
+  },
+  {
+   "fecha": "2026-04-16",
+   "service": "inscripciones",
+   "peticiones": 622
+  },
+  {
+   "fecha": "2026-04-16",
+   "service": "materias",
+   "peticiones": 1170
+  },
+  {
+   "fecha": "2026-04-17",
+   "service": "auth",
+   "peticiones": 457
+  },
+  {
+   "fecha": "2026-04-17",
+   "service": "estudiantes",
+   "peticiones": 316
+  },
+  {
+   "fecha": "2026-04-17",
+   "service": "gateway",
+   "peticiones": 1660
+  },
+  {
+   "fecha": "2026-04-17",
+   "service": "inscripciones",
+   "peticiones": 527
+  },
+  {
+   "fecha": "2026-04-17",
+   "service": "materias",
+   "peticiones": 998
+  },
+  {
+   "fecha": "2026-04-18",
+   "service": "auth",
+   "peticiones": 303
+  },
+  {
+   "fecha": "2026-04-18",
+   "service": "estudiantes",
+   "peticiones": 192
+  },
+  {
+   "fecha": "2026-04-18",
+   "service": "gateway",
+   "peticiones": 1151
+  },
+  {
+   "fecha": "2026-04-18",
+   "service": "inscripciones",
+   "peticiones": 346
+  },
+  {
+   "fecha": "2026-04-18",
+   "service": "materias",
+   "peticiones": 668
+  },
+  {
+   "fecha": "2026-04-19",
+   "service": "auth",
+   "peticiones": 190
+  },
+  {
+   "fecha": "2026-04-19",
+   "service": "estudiantes",
+   "peticiones": 104
+  },
+  {
+   "fecha": "2026-04-19",
+   "service": "gateway",
+   "peticiones": 656
+  },
+  {
+   "fecha": "2026-04-19",
+   "service": "inscripciones",
+   "peticiones": 179
+  },
+  {
+   "fecha": "2026-04-19",
+   "service": "materias",
+   "peticiones": 374
+  },
+  {
+   "fecha": "2026-04-20",
+   "service": "auth",
+   "peticiones": 451
+  },
+  {
+   "fecha": "2026-04-20",
+   "service": "estudiantes",
+   "peticiones": 330
+  },
+  {
+   "fecha": "2026-04-20",
+   "service": "gateway",
+   "peticiones": 1804
+  },
+  {
+   "fecha": "2026-04-20",
+   "service": "inscripciones",
+   "peticiones": 580
+  },
+  {
+   "fecha": "2026-04-20",
+   "service": "materias",
+   "peticiones": 1173
+  },
+  {
+   "fecha": "2026-04-21",
+   "service": "auth",
+   "peticiones": 531
+  },
+  {
+   "fecha": "2026-04-21",
+   "service": "estudiantes",
+   "peticiones": 374
+  },
+  {
+   "fecha": "2026-04-21",
+   "service": "gateway",
+   "peticiones": 2003
+  },
+  {
+   "fecha": "2026-04-21",
+   "service": "inscripciones",
+   "peticiones": 619
+  },
+  {
+   "fecha": "2026-04-21",
+   "service": "materias",
+   "peticiones": 1254
+  },
+  {
+   "fecha": "2026-04-22",
+   "service": "auth",
+   "peticiones": 547
+  },
+  {
+   "fecha": "2026-04-22",
+   "service": "estudiantes",
+   "peticiones": 347
+  },
+  {
+   "fecha": "2026-04-22",
+   "service": "gateway",
+   "peticiones": 2045
+  },
+  {
+   "fecha": "2026-04-22",
+   "service": "inscripciones",
+   "peticiones": 616
+  },
+  {
+   "fecha": "2026-04-22",
+   "service": "materias",
+   "peticiones": 1218
+  },
+  {
+   "fecha": "2026-04-23",
+   "service": "auth",
+   "peticiones": 533
+  },
+  {
+   "fecha": "2026-04-23",
+   "service": "estudiantes",
+   "peticiones": 387
+  },
+  {
+   "fecha": "2026-04-23",
+   "service": "gateway",
+   "peticiones": 2022
+  },
+  {
+   "fecha": "2026-04-23",
+   "service": "inscripciones",
+   "peticiones": 627
+  },
+  {
+   "fecha": "2026-04-23",
+   "service": "materias",
+   "peticiones": 1267
+  },
+  {
+   "fecha": "2026-04-24",
+   "service": "auth",
+   "peticiones": 434
+  },
+  {
+   "fecha": "2026-04-24",
+   "service": "estudiantes",
+   "peticiones": 300
+  },
+  {
+   "fecha": "2026-04-24",
+   "service": "gateway",
+   "peticiones": 1673
+  },
+  {
+   "fecha": "2026-04-24",
+   "service": "inscripciones",
+   "peticiones": 531
+  },
+  {
+   "fecha": "2026-04-24",
+   "service": "materias",
+   "peticiones": 1028
+  },
+  {
+   "fecha": "2026-04-25",
+   "service": "auth",
+   "peticiones": 299
+  },
+  {
+   "fecha": "2026-04-25",
+   "service": "estudiantes",
+   "peticiones": 212
+  },
+  {
+   "fecha": "2026-04-25",
+   "service": "gateway",
+   "peticiones": 1168
+  },
+  {
+   "fecha": "2026-04-25",
+   "service": "inscripciones",
+   "peticiones": 383
+  },
+  {
+   "fecha": "2026-04-25",
+   "service": "materias",
+   "peticiones": 683
+  },
+  {
+   "fecha": "2026-04-26",
+   "service": "auth",
+   "peticiones": 191
+  },
+  {
+   "fecha": "2026-04-26",
+   "service": "estudiantes",
+   "peticiones": 134
+  },
+  {
+   "fecha": "2026-04-26",
+   "service": "gateway",
+   "peticiones": 694
+  },
+  {
+   "fecha": "2026-04-26",
+   "service": "inscripciones",
+   "peticiones": 218
+  },
+  {
+   "fecha": "2026-04-26",
+   "service": "materias",
+   "peticiones": 427
+  },
+  {
+   "fecha": "2026-04-27",
+   "service": "auth",
+   "peticiones": 458
+  },
+  {
+   "fecha": "2026-04-27",
+   "service": "estudiantes",
+   "peticiones": 272
+  },
+  {
+   "fecha": "2026-04-27",
+   "service": "gateway",
+   "peticiones": 1740
+  },
+  {
+   "fecha": "2026-04-27",
+   "service": "inscripciones",
+   "peticiones": 534
+  },
+  {
+   "fecha": "2026-04-27",
+   "service": "materias",
+   "peticiones": 1006
+  },
+  {
+   "fecha": "2026-04-28",
+   "service": "auth",
+   "peticiones": 545
+  },
+  {
+   "fecha": "2026-04-28",
+   "service": "estudiantes",
+   "peticiones": 398
+  },
+  {
+   "fecha": "2026-04-28",
+   "service": "gateway",
+   "peticiones": 2064
+  },
+  {
+   "fecha": "2026-04-28",
+   "service": "inscripciones",
+   "peticiones": 628
+  },
+  {
+   "fecha": "2026-04-28",
+   "service": "materias",
+   "peticiones": 1313
+  },
+  {
+   "fecha": "2026-04-29",
+   "service": "auth",
+   "peticiones": 549
+  },
+  {
+   "fecha": "2026-04-29",
+   "service": "estudiantes",
+   "peticiones": 376
+  },
+  {
+   "fecha": "2026-04-29",
+   "service": "gateway",
+   "peticiones": 2079
+  },
+  {
+   "fecha": "2026-04-29",
+   "service": "inscripciones",
+   "peticiones": 644
+  },
+  {
+   "fecha": "2026-04-29",
+   "service": "materias",
+   "peticiones": 1246
+  },
+  {
+   "fecha": "2026-04-30",
+   "service": "auth",
+   "peticiones": 494
+  },
+  {
+   "fecha": "2026-04-30",
+   "service": "estudiantes",
+   "peticiones": 334
+  },
+  {
+   "fecha": "2026-04-30",
+   "service": "gateway",
+   "peticiones": 1914
+  },
+  {
+   "fecha": "2026-04-30",
+   "service": "inscripciones",
+   "peticiones": 593
+  },
+  {
+   "fecha": "2026-04-30",
+   "service": "materias",
+   "peticiones": 1167
+  },
+  {
+   "fecha": "2026-05-01",
+   "service": "auth",
+   "peticiones": 426
+  },
+  {
+   "fecha": "2026-05-01",
+   "service": "estudiantes",
+   "peticiones": 311
+  },
+  {
+   "fecha": "2026-05-01",
+   "service": "gateway",
+   "peticiones": 1551
+  },
+  {
+   "fecha": "2026-05-01",
+   "service": "inscripciones",
+   "peticiones": 499
+  },
+  {
+   "fecha": "2026-05-01",
+   "service": "materias",
+   "peticiones": 984
+  },
+  {
+   "fecha": "2026-05-02",
+   "service": "auth",
+   "peticiones": 296
+  },
+  {
+   "fecha": "2026-05-02",
+   "service": "estudiantes",
+   "peticiones": 199
+  },
+  {
+   "fecha": "2026-05-02",
+   "service": "gateway",
+   "peticiones": 1144
+  },
+  {
+   "fecha": "2026-05-02",
+   "service": "inscripciones",
+   "peticiones": 355
+  },
+  {
+   "fecha": "2026-05-02",
+   "service": "materias",
+   "peticiones": 704
+  },
+  {
+   "fecha": "2026-05-03",
+   "service": "auth",
+   "peticiones": 176
+  },
+  {
+   "fecha": "2026-05-03",
+   "service": "estudiantes",
+   "peticiones": 110
+  },
+  {
+   "fecha": "2026-05-03",
+   "service": "gateway",
+   "peticiones": 629
+  },
+  {
+   "fecha": "2026-05-03",
+   "service": "inscripciones",
+   "peticiones": 200
+  },
+  {
+   "fecha": "2026-05-03",
+   "service": "materias",
+   "peticiones": 375
+  },
+  {
+   "fecha": "2026-05-04",
+   "service": "auth",
+   "peticiones": 437
+  },
+  {
+   "fecha": "2026-05-04",
+   "service": "estudiantes",
+   "peticiones": 320
+  },
+  {
+   "fecha": "2026-05-04",
+   "service": "gateway",
+   "peticiones": 1698
+  },
+  {
+   "fecha": "2026-05-04",
+   "service": "inscripciones",
+   "peticiones": 532
+  },
+  {
+   "fecha": "2026-05-04",
+   "service": "materias",
+   "peticiones": 1089
+  },
+  {
+   "fecha": "2026-05-05",
+   "service": "auth",
+   "peticiones": 517
+  },
+  {
+   "fecha": "2026-05-05",
+   "service": "estudiantes",
+   "peticiones": 339
+  },
+  {
+   "fecha": "2026-05-05",
+   "service": "gateway",
+   "peticiones": 1968
+  },
+  {
+   "fecha": "2026-05-05",
+   "service": "inscripciones",
+   "peticiones": 595
+  },
+  {
+   "fecha": "2026-05-05",
+   "service": "materias",
+   "peticiones": 1206
+  },
+  {
+   "fecha": "2026-05-06",
+   "service": "auth",
+   "peticiones": 599
+  },
+  {
+   "fecha": "2026-05-06",
+   "service": "estudiantes",
+   "peticiones": 421
+  },
+  {
+   "fecha": "2026-05-06",
+   "service": "gateway",
+   "peticiones": 2327
+  },
+  {
+   "fecha": "2026-05-06",
+   "service": "inscripciones",
+   "peticiones": 707
+  },
+  {
+   "fecha": "2026-05-06",
+   "service": "materias",
+   "peticiones": 1457
+  },
+  {
+   "fecha": "2026-05-07",
+   "service": "auth",
+   "peticiones": 491
+  },
+  {
+   "fecha": "2026-05-07",
+   "service": "estudiantes",
+   "peticiones": 345
+  },
+  {
+   "fecha": "2026-05-07",
+   "service": "gateway",
+   "peticiones": 1896
+  },
+  {
+   "fecha": "2026-05-07",
+   "service": "inscripciones",
+   "peticiones": 570
+  },
+  {
+   "fecha": "2026-05-07",
+   "service": "materias",
+   "peticiones": 1205
+  },
+  {
+   "fecha": "2026-05-08",
+   "service": "auth",
+   "peticiones": 415
+  },
+  {
+   "fecha": "2026-05-08",
+   "service": "estudiantes",
+   "peticiones": 299
+  },
+  {
+   "fecha": "2026-05-08",
+   "service": "gateway",
+   "peticiones": 1589
+  },
+  {
+   "fecha": "2026-05-08",
+   "service": "inscripciones",
+   "peticiones": 488
+  },
+  {
+   "fecha": "2026-05-08",
+   "service": "materias",
+   "peticiones": 1029
+  },
+  {
+   "fecha": "2026-05-09",
+   "service": "auth",
+   "peticiones": 256
+  },
+  {
+   "fecha": "2026-05-09",
+   "service": "estudiantes",
+   "peticiones": 184
+  },
+  {
+   "fecha": "2026-05-09",
+   "service": "gateway",
+   "peticiones": 987
+  },
+  {
+   "fecha": "2026-05-09",
+   "service": "inscripciones",
+   "peticiones": 297
+  },
+  {
+   "fecha": "2026-05-09",
+   "service": "materias",
+   "peticiones": 647
+  },
+  {
+   "fecha": "2026-05-10",
+   "service": "auth",
+   "peticiones": 203
+  },
+  {
+   "fecha": "2026-05-10",
+   "service": "estudiantes",
+   "peticiones": 141
+  },
+  {
+   "fecha": "2026-05-10",
+   "service": "gateway",
+   "peticiones": 743
+  },
+  {
+   "fecha": "2026-05-10",
+   "service": "inscripciones",
+   "peticiones": 231
+  },
+  {
+   "fecha": "2026-05-10",
+   "service": "materias",
+   "peticiones": 485
+  },
+  {
+   "fecha": "2026-05-11",
+   "service": "auth",
+   "peticiones": 852
+  },
+  {
+   "fecha": "2026-05-11",
+   "service": "estudiantes",
+   "peticiones": 725
+  },
+  {
+   "fecha": "2026-05-11",
+   "service": "gateway",
+   "peticiones": 3262
+  },
+  {
+   "fecha": "2026-05-11",
+   "service": "inscripciones",
+   "peticiones": 1427
+  },
+  {
+   "fecha": "2026-05-11",
+   "service": "materias",
+   "peticiones": 2119
+  },
+  {
+   "fecha": "2026-05-12",
+   "service": "auth",
+   "peticiones": 1155
+  },
+  {
+   "fecha": "2026-05-12",
+   "service": "estudiantes",
+   "peticiones": 986
+  },
+  {
+   "fecha": "2026-05-12",
+   "service": "gateway",
+   "peticiones": 4445
+  },
+  {
+   "fecha": "2026-05-12",
+   "service": "inscripciones",
+   "peticiones": 1995
+  },
+  {
+   "fecha": "2026-05-12",
+   "service": "materias",
+   "peticiones": 2807
+  },
+  {
+   "fecha": "2026-05-13",
+   "service": "auth",
+   "peticiones": 1110
+  },
+  {
+   "fecha": "2026-05-13",
+   "service": "estudiantes",
+   "peticiones": 982
+  },
+  {
+   "fecha": "2026-05-13",
+   "service": "gateway",
+   "peticiones": 4409
+  },
+  {
+   "fecha": "2026-05-13",
+   "service": "inscripciones",
+   "peticiones": 1939
+  },
+  {
+   "fecha": "2026-05-13",
+   "service": "materias",
+   "peticiones": 2839
+  },
+  {
+   "fecha": "2026-05-14",
+   "service": "auth",
+   "peticiones": 1038
+  },
+  {
+   "fecha": "2026-05-14",
+   "service": "estudiantes",
+   "peticiones": 870
+  },
+  {
+   "fecha": "2026-05-14",
+   "service": "gateway",
+   "peticiones": 3995
+  },
+  {
+   "fecha": "2026-05-14",
+   "service": "inscripciones",
+   "peticiones": 1743
+  },
+  {
+   "fecha": "2026-05-14",
+   "service": "materias",
+   "peticiones": 2546
+  },
+  {
+   "fecha": "2026-05-15",
+   "service": "auth",
+   "peticiones": 943
+  },
+  {
+   "fecha": "2026-05-15",
+   "service": "estudiantes",
+   "peticiones": 808
+  },
+  {
+   "fecha": "2026-05-15",
+   "service": "gateway",
+   "peticiones": 3615
+  },
+  {
+   "fecha": "2026-05-15",
+   "service": "inscripciones",
+   "peticiones": 1563
+  },
+  {
+   "fecha": "2026-05-15",
+   "service": "materias",
+   "peticiones": 2400
+  },
+  {
+   "fecha": "2026-05-16",
+   "service": "auth",
+   "peticiones": 581
+  },
+  {
+   "fecha": "2026-05-16",
+   "service": "estudiantes",
+   "peticiones": 517
+  },
+  {
+   "fecha": "2026-05-16",
+   "service": "gateway",
+   "peticiones": 2306
+  },
+  {
+   "fecha": "2026-05-16",
+   "service": "inscripciones",
+   "peticiones": 1034
+  },
+  {
+   "fecha": "2026-05-16",
+   "service": "materias",
+   "peticiones": 1534
+  },
+  {
+   "fecha": "2026-05-17",
+   "service": "auth",
+   "peticiones": 405
+  },
+  {
+   "fecha": "2026-05-17",
+   "service": "estudiantes",
+   "peticiones": 331
+  },
+  {
+   "fecha": "2026-05-17",
+   "service": "gateway",
+   "peticiones": 1506
+  },
+  {
+   "fecha": "2026-05-17",
+   "service": "inscripciones",
+   "peticiones": 653
+  },
+  {
+   "fecha": "2026-05-17",
+   "service": "materias",
+   "peticiones": 989
+  },
+  {
+   "fecha": "2026-05-18",
+   "service": "auth",
+   "peticiones": 899
+  },
+  {
+   "fecha": "2026-05-18",
+   "service": "estudiantes",
+   "peticiones": 780
+  },
+  {
+   "fecha": "2026-05-18",
+   "service": "gateway",
+   "peticiones": 3462
+  },
+  {
+   "fecha": "2026-05-18",
+   "service": "inscripciones",
+   "peticiones": 1541
+  },
+  {
+   "fecha": "2026-05-18",
+   "service": "materias",
+   "peticiones": 2262
+  },
+  {
+   "fecha": "2026-05-19",
+   "service": "auth",
+   "peticiones": 1140
+  },
+  {
+   "fecha": "2026-05-19",
+   "service": "estudiantes",
+   "peticiones": 959
+  },
+  {
+   "fecha": "2026-05-19",
+   "service": "gateway",
+   "peticiones": 4391
+  },
+  {
+   "fecha": "2026-05-19",
+   "service": "inscripciones",
+   "peticiones": 1894
+  },
+  {
+   "fecha": "2026-05-19",
+   "service": "materias",
+   "peticiones": 2782
+  },
+  {
+   "fecha": "2026-05-20",
+   "service": "auth",
+   "peticiones": 1080
+  },
+  {
+   "fecha": "2026-05-20",
+   "service": "estudiantes",
+   "peticiones": 907
+  },
+  {
+   "fecha": "2026-05-20",
+   "service": "gateway",
+   "peticiones": 4090
+  },
+  {
+   "fecha": "2026-05-20",
+   "service": "inscripciones",
+   "peticiones": 1795
+  },
+  {
+   "fecha": "2026-05-20",
+   "service": "materias",
+   "peticiones": 2605
+  },
+  {
+   "fecha": "2026-05-21",
+   "service": "auth",
+   "peticiones": 997
+  },
+  {
+   "fecha": "2026-05-21",
+   "service": "estudiantes",
+   "peticiones": 867
+  },
+  {
+   "fecha": "2026-05-21",
+   "service": "gateway",
+   "peticiones": 3902
+  },
+  {
+   "fecha": "2026-05-21",
+   "service": "inscripciones",
+   "peticiones": 1738
+  },
+  {
+   "fecha": "2026-05-21",
+   "service": "materias",
+   "peticiones": 2544
+  },
+  {
+   "fecha": "2026-05-22",
+   "service": "auth",
+   "peticiones": 939
+  },
+  {
+   "fecha": "2026-05-22",
+   "service": "estudiantes",
+   "peticiones": 844
+  },
+  {
+   "fecha": "2026-05-22",
+   "service": "gateway",
+   "peticiones": 3710
+  },
+  {
+   "fecha": "2026-05-22",
+   "service": "inscripciones",
+   "peticiones": 1705
+  },
+  {
+   "fecha": "2026-05-22",
+   "service": "materias",
+   "peticiones": 2388
+  },
+  {
+   "fecha": "2026-05-23",
+   "service": "auth",
+   "peticiones": 545
+  },
+  {
+   "fecha": "2026-05-23",
+   "service": "estudiantes",
+   "peticiones": 477
+  },
+  {
+   "fecha": "2026-05-23",
+   "service": "gateway",
+   "peticiones": 2125
+  },
+  {
+   "fecha": "2026-05-23",
+   "service": "inscripciones",
+   "peticiones": 922
+  },
+  {
+   "fecha": "2026-05-23",
+   "service": "materias",
+   "peticiones": 1370
+  },
+  {
+   "fecha": "2026-05-24",
+   "service": "auth",
+   "peticiones": 380
+  },
+  {
+   "fecha": "2026-05-24",
+   "service": "estudiantes",
+   "peticiones": 316
+  },
+  {
+   "fecha": "2026-05-24",
+   "service": "gateway",
+   "peticiones": 1474
+  },
+  {
+   "fecha": "2026-05-24",
+   "service": "inscripciones",
+   "peticiones": 649
+  },
+  {
+   "fecha": "2026-05-24",
+   "service": "materias",
+   "peticiones": 939
+  },
+  {
+   "fecha": "2026-05-25",
+   "service": "auth",
+   "peticiones": 463
+  },
+  {
+   "fecha": "2026-05-25",
+   "service": "estudiantes",
+   "peticiones": 357
+  },
+  {
+   "fecha": "2026-05-25",
+   "service": "gateway",
+   "peticiones": 1825
+  },
+  {
+   "fecha": "2026-05-25",
+   "service": "inscripciones",
+   "peticiones": 586
+  },
+  {
+   "fecha": "2026-05-25",
+   "service": "materias",
+   "peticiones": 1162
+  },
+  {
+   "fecha": "2026-05-26",
+   "service": "auth",
+   "peticiones": 493
+  },
+  {
+   "fecha": "2026-05-26",
+   "service": "estudiantes",
+   "peticiones": 316
+  },
+  {
+   "fecha": "2026-05-26",
+   "service": "gateway",
+   "peticiones": 1875
+  },
+  {
+   "fecha": "2026-05-26",
+   "service": "inscripciones",
+   "peticiones": 580
+  },
+  {
+   "fecha": "2026-05-26",
+   "service": "materias",
+   "peticiones": 1111
+  },
+  {
+   "fecha": "2026-05-27",
+   "service": "auth",
+   "peticiones": 493
+  },
+  {
+   "fecha": "2026-05-27",
+   "service": "estudiantes",
+   "peticiones": 354
+  },
+  {
+   "fecha": "2026-05-27",
+   "service": "gateway",
+   "peticiones": 1884
+  },
+  {
+   "fecha": "2026-05-27",
+   "service": "inscripciones",
+   "peticiones": 583
+  },
+  {
+   "fecha": "2026-05-27",
+   "service": "materias",
+   "peticiones": 1206
+  },
+  {
+   "fecha": "2026-05-28",
+   "service": "auth",
+   "peticiones": 475
+  },
+  {
+   "fecha": "2026-05-28",
+   "service": "estudiantes",
+   "peticiones": 326
+  },
+  {
+   "fecha": "2026-05-28",
+   "service": "gateway",
+   "peticiones": 1811
+  },
+  {
+   "fecha": "2026-05-28",
+   "service": "inscripciones",
+   "peticiones": 566
+  },
+  {
+   "fecha": "2026-05-28",
+   "service": "materias",
+   "peticiones": 1095
+  },
+  {
+   "fecha": "2026-05-29",
+   "service": "auth",
+   "peticiones": 393
+  },
+  {
+   "fecha": "2026-05-29",
+   "service": "estudiantes",
+   "peticiones": 272
+  },
+  {
+   "fecha": "2026-05-29",
+   "service": "gateway",
+   "peticiones": 1506
+  },
+  {
+   "fecha": "2026-05-29",
+   "service": "inscripciones",
+   "peticiones": 452
+  },
+  {
+   "fecha": "2026-05-29",
+   "service": "materias",
+   "peticiones": 920
+  },
+  {
+   "fecha": "2026-05-30",
+   "service": "auth",
+   "peticiones": 246
+  },
+  {
+   "fecha": "2026-05-30",
+   "service": "estudiantes",
+   "peticiones": 182
+  },
+  {
+   "fecha": "2026-05-30",
+   "service": "gateway",
+   "peticiones": 960
+  },
+  {
+   "fecha": "2026-05-30",
+   "service": "inscripciones",
+   "peticiones": 300
+  },
+  {
+   "fecha": "2026-05-30",
+   "service": "materias",
+   "peticiones": 586
+  },
+  {
+   "fecha": "2026-05-31",
+   "service": "auth",
+   "peticiones": 168
+  },
+  {
+   "fecha": "2026-05-31",
+   "service": "estudiantes",
+   "peticiones": 136
+  },
+  {
+   "fecha": "2026-05-31",
+   "service": "gateway",
+   "peticiones": 678
+  },
+  {
+   "fecha": "2026-05-31",
+   "service": "inscripciones",
+   "peticiones": 205
+  },
+  {
+   "fecha": "2026-05-31",
+   "service": "materias",
+   "peticiones": 453
+  },
+  {
+   "fecha": "2026-06-01",
+   "service": "auth",
+   "peticiones": 394
+  },
+  {
+   "fecha": "2026-06-01",
+   "service": "estudiantes",
+   "peticiones": 296
+  },
+  {
+   "fecha": "2026-06-01",
+   "service": "gateway",
+   "peticiones": 1517
+  },
+  {
+   "fecha": "2026-06-01",
+   "service": "inscripciones",
+   "peticiones": 479
+  },
+  {
+   "fecha": "2026-06-01",
+   "service": "materias",
+   "peticiones": 996
+  },
+  {
+   "fecha": "2026-06-02",
+   "service": "auth",
+   "peticiones": 511
+  },
+  {
+   "fecha": "2026-06-02",
+   "service": "estudiantes",
+   "peticiones": 371
+  },
+  {
+   "fecha": "2026-06-02",
+   "service": "gateway",
+   "peticiones": 1989
+  },
+  {
+   "fecha": "2026-06-02",
+   "service": "inscripciones",
+   "peticiones": 641
+  },
+  {
+   "fecha": "2026-06-02",
+   "service": "materias",
+   "peticiones": 1247
+  },
+  {
+   "fecha": "2026-06-03",
+   "service": "auth",
+   "peticiones": 435
+  },
+  {
+   "fecha": "2026-06-03",
+   "service": "estudiantes",
+   "peticiones": 287
+  },
+  {
+   "fecha": "2026-06-03",
+   "service": "gateway",
+   "peticiones": 1608
+  },
+  {
+   "fecha": "2026-06-03",
+   "service": "inscripciones",
+   "peticiones": 488
+  },
+  {
+   "fecha": "2026-06-03",
+   "service": "materias",
+   "peticiones": 980
+  },
+  {
+   "fecha": "2026-06-04",
+   "service": "auth",
+   "peticiones": 509
+  },
+  {
+   "fecha": "2026-06-04",
+   "service": "estudiantes",
+   "peticiones": 377
+  },
+  {
+   "fecha": "2026-06-04",
+   "service": "gateway",
+   "peticiones": 1895
+  },
+  {
+   "fecha": "2026-06-04",
+   "service": "inscripciones",
+   "peticiones": 593
+  },
+  {
+   "fecha": "2026-06-04",
+   "service": "materias",
+   "peticiones": 1238
+  },
+  {
+   "fecha": "2026-06-05",
+   "service": "auth",
+   "peticiones": 387
+  },
+  {
+   "fecha": "2026-06-05",
+   "service": "estudiantes",
+   "peticiones": 274
+  },
+  {
+   "fecha": "2026-06-05",
+   "service": "gateway",
+   "peticiones": 1472
+  },
+  {
+   "fecha": "2026-06-05",
+   "service": "inscripciones",
+   "peticiones": 432
+  },
+  {
+   "fecha": "2026-06-05",
+   "service": "materias",
+   "peticiones": 934
+  },
+  {
+   "fecha": "2026-06-06",
+   "service": "auth",
+   "peticiones": 260
+  },
+  {
+   "fecha": "2026-06-06",
+   "service": "estudiantes",
+   "peticiones": 178
+  },
+  {
+   "fecha": "2026-06-06",
+   "service": "gateway",
+   "peticiones": 959
+  },
+  {
+   "fecha": "2026-06-06",
+   "service": "inscripciones",
+   "peticiones": 297
+  },
+  {
+   "fecha": "2026-06-06",
+   "service": "materias",
+   "peticiones": 584
+  },
+  {
+   "fecha": "2026-06-07",
+   "service": "auth",
+   "peticiones": 189
+  },
+  {
+   "fecha": "2026-06-07",
+   "service": "estudiantes",
+   "peticiones": 144
+  },
+  {
+   "fecha": "2026-06-07",
+   "service": "gateway",
+   "peticiones": 702
+  },
+  {
+   "fecha": "2026-06-07",
+   "service": "inscripciones",
+   "peticiones": 235
+  },
+  {
+   "fecha": "2026-06-07",
+   "service": "materias",
+   "peticiones": 465
+  },
+  {
+   "fecha": "2026-06-08",
+   "service": "auth",
+   "peticiones": 397
+  },
+  {
+   "fecha": "2026-06-08",
+   "service": "estudiantes",
+   "peticiones": 282
+  },
+  {
+   "fecha": "2026-06-08",
+   "service": "gateway",
+   "peticiones": 1537
+  },
+  {
+   "fecha": "2026-06-08",
+   "service": "inscripciones",
+   "peticiones": 475
+  },
+  {
+   "fecha": "2026-06-08",
+   "service": "materias",
+   "peticiones": 950
+  },
+  {
+   "fecha": "2026-06-09",
+   "service": "auth",
+   "peticiones": 579
+  },
+  {
+   "fecha": "2026-06-09",
+   "service": "estudiantes",
+   "peticiones": 431
+  },
+  {
+   "fecha": "2026-06-09",
+   "service": "gateway",
+   "peticiones": 2271
+  },
+  {
+   "fecha": "2026-06-09",
+   "service": "inscripciones",
+   "peticiones": 735
+  },
+  {
+   "fecha": "2026-06-09",
+   "service": "materias",
+   "peticiones": 1441
+  },
+  {
+   "fecha": "2026-06-10",
+   "service": "auth",
+   "peticiones": 472
+  },
+  {
+   "fecha": "2026-06-10",
+   "service": "estudiantes",
+   "peticiones": 346
+  },
+  {
+   "fecha": "2026-06-10",
+   "service": "gateway",
+   "peticiones": 1844
+  },
+  {
+   "fecha": "2026-06-10",
+   "service": "inscripciones",
+   "peticiones": 570
+  },
+  {
+   "fecha": "2026-06-10",
+   "service": "materias",
+   "peticiones": 1163
+  },
+  {
+   "fecha": "2026-06-11",
+   "service": "auth",
+   "peticiones": 476
+  },
+  {
+   "fecha": "2026-06-11",
+   "service": "estudiantes",
+   "peticiones": 322
+  },
+  {
+   "fecha": "2026-06-11",
+   "service": "gateway",
+   "peticiones": 1805
+  },
+  {
+   "fecha": "2026-06-11",
+   "service": "inscripciones",
+   "peticiones": 550
+  },
+  {
+   "fecha": "2026-06-11",
+   "service": "materias",
+   "peticiones": 1124
+  },
+  {
+   "fecha": "2026-06-12",
+   "service": "auth",
+   "peticiones": 423
+  },
+  {
+   "fecha": "2026-06-12",
+   "service": "estudiantes",
+   "peticiones": 279
+  },
+  {
+   "fecha": "2026-06-12",
+   "service": "gateway",
+   "peticiones": 1570
+  },
+  {
+   "fecha": "2026-06-12",
+   "service": "inscripciones",
+   "peticiones": 458
+  },
+  {
+   "fecha": "2026-06-12",
+   "service": "materias",
+   "peticiones": 966
+  },
+  {
+   "fecha": "2026-06-13",
+   "service": "auth",
+   "peticiones": 246
+  },
+  {
+   "fecha": "2026-06-13",
+   "service": "estudiantes",
+   "peticiones": 133
+  },
+  {
+   "fecha": "2026-06-13",
+   "service": "gateway",
+   "peticiones": 913
+  },
+  {
+   "fecha": "2026-06-13",
+   "service": "inscripciones",
+   "peticiones": 245
+  },
+  {
+   "fecha": "2026-06-13",
+   "service": "materias",
+   "peticiones": 547
+  },
+  {
+   "fecha": "2026-06-14",
+   "service": "auth",
+   "peticiones": 171
+  },
+  {
+   "fecha": "2026-06-14",
+   "service": "estudiantes",
+   "peticiones": 133
+  },
+  {
+   "fecha": "2026-06-14",
+   "service": "gateway",
+   "peticiones": 684
+  },
+  {
+   "fecha": "2026-06-14",
+   "service": "inscripciones",
+   "peticiones": 226
+  },
+  {
+   "fecha": "2026-06-14",
+   "service": "materias",
+   "peticiones": 442
+  },
+  {
+   "fecha": "2026-06-15",
+   "service": "auth",
+   "peticiones": 1125
+  },
+  {
+   "fecha": "2026-06-15",
+   "service": "estudiantes",
+   "peticiones": 927
+  },
+  {
+   "fecha": "2026-06-15",
+   "service": "gateway",
+   "peticiones": 4386
+  },
+  {
+   "fecha": "2026-06-15",
+   "service": "inscripciones",
+   "peticiones": 1912
+  },
+  {
+   "fecha": "2026-06-15",
+   "service": "materias",
+   "peticiones": 2741
+  },
+  {
+   "fecha": "2026-06-16",
+   "service": "auth",
+   "peticiones": 1407
+  },
+  {
+   "fecha": "2026-06-16",
+   "service": "estudiantes",
+   "peticiones": 1228
+  },
+  {
+   "fecha": "2026-06-16",
+   "service": "gateway",
+   "peticiones": 5525
+  },
+  {
+   "fecha": "2026-06-16",
+   "service": "inscripciones",
+   "peticiones": 2490
+  },
+  {
+   "fecha": "2026-06-16",
+   "service": "materias",
+   "peticiones": 3503
+  },
+  {
+   "fecha": "2026-06-17",
+   "service": "auth",
+   "peticiones": 1442
+  },
+  {
+   "fecha": "2026-06-17",
+   "service": "estudiantes",
+   "peticiones": 1211
+  },
+  {
+   "fecha": "2026-06-17",
+   "service": "gateway",
+   "peticiones": 5540
+  },
+  {
+   "fecha": "2026-06-17",
+   "service": "inscripciones",
+   "peticiones": 2422
+  },
+  {
+   "fecha": "2026-06-17",
+   "service": "materias",
+   "peticiones": 3540
+  },
+  {
+   "fecha": "2026-06-18",
+   "service": "auth",
+   "peticiones": 1301
+  },
+  {
+   "fecha": "2026-06-18",
+   "service": "estudiantes",
+   "peticiones": 1110
+  },
+  {
+   "fecha": "2026-06-18",
+   "service": "gateway",
+   "peticiones": 4912
+  },
+  {
+   "fecha": "2026-06-18",
+   "service": "inscripciones",
+   "peticiones": 2147
+  },
+  {
+   "fecha": "2026-06-18",
+   "service": "materias",
+   "peticiones": 3149
+  },
+  {
+   "fecha": "2026-06-19",
+   "service": "auth",
+   "peticiones": 1154
+  },
+  {
+   "fecha": "2026-06-19",
+   "service": "estudiantes",
+   "peticiones": 939
+  },
+  {
+   "fecha": "2026-06-19",
+   "service": "gateway",
+   "peticiones": 4349
+  },
+  {
+   "fecha": "2026-06-19",
+   "service": "inscripciones",
+   "peticiones": 1950
+  },
+  {
+   "fecha": "2026-06-19",
+   "service": "materias",
+   "peticiones": 2702
+  },
+  {
+   "fecha": "2026-06-20",
+   "service": "auth",
+   "peticiones": 730
+  },
+  {
+   "fecha": "2026-06-20",
+   "service": "estudiantes",
+   "peticiones": 654
+  },
+  {
+   "fecha": "2026-06-20",
+   "service": "gateway",
+   "peticiones": 2851
+  },
+  {
+   "fecha": "2026-06-20",
+   "service": "inscripciones",
+   "peticiones": 1268
+  },
+  {
+   "fecha": "2026-06-20",
+   "service": "materias",
+   "peticiones": 1846
+  },
+  {
+   "fecha": "2026-06-21",
+   "service": "auth",
+   "peticiones": 516
+  },
+  {
+   "fecha": "2026-06-21",
+   "service": "estudiantes",
+   "peticiones": 481
+  },
+  {
+   "fecha": "2026-06-21",
+   "service": "gateway",
+   "peticiones": 1973
+  },
+  {
+   "fecha": "2026-06-21",
+   "service": "inscripciones",
+   "peticiones": 898
+  },
+  {
+   "fecha": "2026-06-21",
+   "service": "materias",
+   "peticiones": 1324
+  },
+  {
+   "fecha": "2026-06-22",
+   "service": "auth",
+   "peticiones": 1176
+  },
+  {
+   "fecha": "2026-06-22",
+   "service": "estudiantes",
+   "peticiones": 1039
+  },
+  {
+   "fecha": "2026-06-22",
+   "service": "gateway",
+   "peticiones": 4640
+  },
+  {
+   "fecha": "2026-06-22",
+   "service": "inscripciones",
+   "peticiones": 2066
+  },
+  {
+   "fecha": "2026-06-22",
+   "service": "materias",
+   "peticiones": 3017
+  },
+  {
+   "fecha": "2026-06-23",
+   "service": "auth",
+   "peticiones": 1457
+  },
+  {
+   "fecha": "2026-06-23",
+   "service": "estudiantes",
+   "peticiones": 1255
+  },
+  {
+   "fecha": "2026-06-23",
+   "service": "gateway",
+   "peticiones": 5548
+  },
+  {
+   "fecha": "2026-06-23",
+   "service": "inscripciones",
+   "peticiones": 2422
+  },
+  {
+   "fecha": "2026-06-23",
+   "service": "materias",
+   "peticiones": 3541
+  },
+  {
+   "fecha": "2026-06-24",
+   "service": "auth",
+   "peticiones": 1492
+  },
+  {
+   "fecha": "2026-06-24",
+   "service": "estudiantes",
+   "peticiones": 1298
+  },
+  {
+   "fecha": "2026-06-24",
+   "service": "gateway",
+   "peticiones": 5780
+  },
+  {
+   "fecha": "2026-06-24",
+   "service": "inscripciones",
+   "peticiones": 2552
+  },
+  {
+   "fecha": "2026-06-24",
+   "service": "materias",
+   "peticiones": 3761
+  },
+  {
+   "fecha": "2026-06-25",
+   "service": "auth",
+   "peticiones": 1266
+  },
+  {
+   "fecha": "2026-06-25",
+   "service": "estudiantes",
+   "peticiones": 1103
+  },
+  {
+   "fecha": "2026-06-25",
+   "service": "gateway",
+   "peticiones": 4824
+  },
+  {
+   "fecha": "2026-06-25",
+   "service": "inscripciones",
+   "peticiones": 2104
+  },
+  {
+   "fecha": "2026-06-25",
+   "service": "materias",
+   "peticiones": 3145
+  },
+  {
+   "fecha": "2026-06-26",
+   "service": "auth",
+   "peticiones": 1089
+  },
+  {
+   "fecha": "2026-06-26",
+   "service": "estudiantes",
+   "peticiones": 885
+  },
+  {
+   "fecha": "2026-06-26",
+   "service": "gateway",
+   "peticiones": 4152
+  },
+  {
+   "fecha": "2026-06-26",
+   "service": "inscripciones",
+   "peticiones": 1789
+  },
+  {
+   "fecha": "2026-06-26",
+   "service": "materias",
+   "peticiones": 2556
+  },
+  {
+   "fecha": "2026-06-27",
+   "service": "auth",
+   "peticiones": 725
+  },
+  {
+   "fecha": "2026-06-27",
+   "service": "estudiantes",
+   "peticiones": 640
+  },
+  {
+   "fecha": "2026-06-27",
+   "service": "gateway",
+   "peticiones": 2778
+  },
+  {
+   "fecha": "2026-06-27",
+   "service": "inscripciones",
+   "peticiones": 1254
+  },
+  {
+   "fecha": "2026-06-27",
+   "service": "materias",
+   "peticiones": 1808
+  },
+  {
+   "fecha": "2026-06-28",
+   "service": "auth",
+   "peticiones": 486
+  },
+  {
+   "fecha": "2026-06-28",
+   "service": "estudiantes",
+   "peticiones": 421
+  },
+  {
+   "fecha": "2026-06-28",
+   "service": "gateway",
+   "peticiones": 1880
+  },
+  {
+   "fecha": "2026-06-28",
+   "service": "inscripciones",
+   "peticiones": 816
+  },
+  {
+   "fecha": "2026-06-28",
+   "service": "materias",
+   "peticiones": 1235
+  },
+  {
+   "fecha": "2026-06-29",
+   "service": "auth",
+   "peticiones": 1197
+  },
+  {
+   "fecha": "2026-06-29",
+   "service": "estudiantes",
+   "peticiones": 1069
+  },
+  {
+   "fecha": "2026-06-29",
+   "service": "gateway",
+   "peticiones": 4642
+  },
+  {
+   "fecha": "2026-06-29",
+   "service": "inscripciones",
+   "peticiones": 2061
+  },
+  {
+   "fecha": "2026-06-29",
+   "service": "materias",
+   "peticiones": 3050
+  },
+  {
+   "fecha": "2026-06-30",
+   "service": "auth",
+   "peticiones": 1382
+  },
+  {
+   "fecha": "2026-06-30",
+   "service": "estudiantes",
+   "peticiones": 1236
+  },
+  {
+   "fecha": "2026-06-30",
+   "service": "gateway",
+   "peticiones": 5288
+  },
+  {
+   "fecha": "2026-06-30",
+   "service": "inscripciones",
+   "peticiones": 2376
+  },
+  {
+   "fecha": "2026-06-30",
+   "service": "materias",
+   "peticiones": 3457
+  },
+  {
+   "fecha": "2026-07-01",
+   "service": "auth",
+   "peticiones": 1348
+  },
+  {
+   "fecha": "2026-07-01",
+   "service": "estudiantes",
+   "peticiones": 1172
+  },
+  {
+   "fecha": "2026-07-01",
+   "service": "gateway",
+   "peticiones": 5087
+  },
+  {
+   "fecha": "2026-07-01",
+   "service": "inscripciones",
+   "peticiones": 2242
+  },
+  {
+   "fecha": "2026-07-01",
+   "service": "materias",
+   "peticiones": 3305
+  },
+  {
+   "fecha": "2026-07-02",
+   "service": "auth",
+   "peticiones": 1358
+  },
+  {
+   "fecha": "2026-07-02",
+   "service": "estudiantes",
+   "peticiones": 1114
+  },
+  {
+   "fecha": "2026-07-02",
+   "service": "gateway",
+   "peticiones": 5068
+  },
+  {
+   "fecha": "2026-07-02",
+   "service": "inscripciones",
+   "peticiones": 2194
+  },
+  {
+   "fecha": "2026-07-02",
+   "service": "materias",
+   "peticiones": 3194
+  },
+  {
+   "fecha": "2026-07-03",
+   "service": "auth",
+   "peticiones": 1199
+  },
+  {
+   "fecha": "2026-07-03",
+   "service": "estudiantes",
+   "peticiones": 1025
+  },
+  {
+   "fecha": "2026-07-03",
+   "service": "gateway",
+   "peticiones": 4571
+  },
+  {
+   "fecha": "2026-07-03",
+   "service": "inscripciones",
+   "peticiones": 2006
+  },
+  {
+   "fecha": "2026-07-03",
+   "service": "materias",
+   "peticiones": 2935
+  },
+  {
+   "fecha": "2026-07-04",
+   "service": "auth",
+   "peticiones": 724
+  },
+  {
+   "fecha": "2026-07-04",
+   "service": "estudiantes",
+   "peticiones": 630
+  },
+  {
+   "fecha": "2026-07-04",
+   "service": "gateway",
+   "peticiones": 2760
+  },
+  {
+   "fecha": "2026-07-04",
+   "service": "inscripciones",
+   "peticiones": 1215
+  },
+  {
+   "fecha": "2026-07-04",
+   "service": "materias",
+   "peticiones": 1789
+  },
+  {
+   "fecha": "2026-07-05",
+   "service": "auth",
+   "peticiones": 499
+  },
+  {
+   "fecha": "2026-07-05",
+   "service": "estudiantes",
+   "peticiones": 481
+  },
+  {
+   "fecha": "2026-07-05",
+   "service": "gateway",
+   "peticiones": 2004
+  },
+  {
+   "fecha": "2026-07-05",
+   "service": "inscripciones",
+   "peticiones": 883
+  },
+  {
+   "fecha": "2026-07-05",
+   "service": "materias",
+   "peticiones": 1333
+  },
+  {
+   "fecha": "2026-07-06",
+   "service": "auth",
+   "peticiones": 1399
+  },
+  {
+   "fecha": "2026-07-06",
+   "service": "estudiantes",
+   "peticiones": 968
+  },
+  {
+   "fecha": "2026-07-06",
+   "service": "gateway",
+   "peticiones": 5398
+  },
+  {
+   "fecha": "2026-07-06",
+   "service": "inscripciones",
+   "peticiones": 3476
+  },
+  {
+   "fecha": "2026-07-06",
+   "service": "materias",
+   "peticiones": 2124
+  },
+  {
+   "fecha": "2026-07-07",
+   "service": "auth",
+   "peticiones": 1720
+  },
+  {
+   "fecha": "2026-07-07",
+   "service": "estudiantes",
+   "peticiones": 1202
+  },
+  {
+   "fecha": "2026-07-07",
+   "service": "gateway",
+   "peticiones": 6676
+  },
+  {
+   "fecha": "2026-07-07",
+   "service": "inscripciones",
+   "peticiones": 4472
+  },
+  {
+   "fecha": "2026-07-07",
+   "service": "materias",
+   "peticiones": 2614
+  },
+  {
+   "fecha": "2026-07-08",
+   "service": "auth",
+   "peticiones": 1625
+  },
+  {
+   "fecha": "2026-07-08",
+   "service": "estudiantes",
+   "peticiones": 1163
+  },
+  {
+   "fecha": "2026-07-08",
+   "service": "gateway",
+   "peticiones": 6492
+  },
+  {
+   "fecha": "2026-07-08",
+   "service": "inscripciones",
+   "peticiones": 4416
+  },
+  {
+   "fecha": "2026-07-08",
+   "service": "materias",
+   "peticiones": 2542
+  },
+  {
+   "fecha": "2026-07-09",
+   "service": "auth",
+   "peticiones": 1590
+  },
+  {
+   "fecha": "2026-07-09",
+   "service": "estudiantes",
+   "peticiones": 1045
+  },
+  {
+   "fecha": "2026-07-09",
+   "service": "gateway",
+   "peticiones": 6123
+  },
+  {
+   "fecha": "2026-07-09",
+   "service": "inscripciones",
+   "peticiones": 4093
+  },
+  {
+   "fecha": "2026-07-09",
+   "service": "materias",
+   "peticiones": 2270
+  },
+  {
+   "fecha": "2026-07-10",
+   "service": "auth",
+   "peticiones": 1390
+  },
+  {
+   "fecha": "2026-07-10",
+   "service": "estudiantes",
+   "peticiones": 1020
+  },
+  {
+   "fecha": "2026-07-10",
+   "service": "gateway",
+   "peticiones": 5465
+  },
+  {
+   "fecha": "2026-07-10",
+   "service": "inscripciones",
+   "peticiones": 3679
+  },
+  {
+   "fecha": "2026-07-10",
+   "service": "materias",
+   "peticiones": 2181
+  },
+  {
+   "fecha": "2026-07-11",
+   "service": "auth",
+   "peticiones": 618
+  },
+  {
+   "fecha": "2026-07-11",
+   "service": "estudiantes",
+   "peticiones": 439
+  },
+  {
+   "fecha": "2026-07-11",
+   "service": "gateway",
+   "peticiones": 2414
+  },
+  {
+   "fecha": "2026-07-11",
+   "service": "inscripciones",
+   "peticiones": 1624
+  },
+  {
+   "fecha": "2026-07-11",
+   "service": "materias",
+   "peticiones": 961
+  },
+  {
+   "fecha": "2026-07-12",
+   "service": "auth",
+   "peticiones": 346
+  },
+  {
+   "fecha": "2026-07-12",
+   "service": "estudiantes",
+   "peticiones": 236
+  },
+  {
+   "fecha": "2026-07-12",
+   "service": "gateway",
+   "peticiones": 1320
+  },
+  {
+   "fecha": "2026-07-12",
+   "service": "inscripciones",
+   "peticiones": 876
+  },
+  {
+   "fecha": "2026-07-12",
+   "service": "materias",
+   "peticiones": 508
+  },
+  {
+   "fecha": "2026-07-13",
+   "service": "auth",
+   "peticiones": 227
+  },
+  {
+   "fecha": "2026-07-13",
+   "service": "estudiantes",
+   "peticiones": 194
+  },
+  {
+   "fecha": "2026-07-13",
+   "service": "gateway",
+   "peticiones": 848
+  },
+  {
+   "fecha": "2026-07-13",
+   "service": "inscripciones",
+   "peticiones": 432
+  },
+  {
+   "fecha": "2026-07-13",
+   "service": "materias",
+   "peticiones": 486
+  },
+  {
+   "fecha": "2026-07-14",
+   "service": "auth",
+   "peticiones": 178
+  },
+  {
+   "fecha": "2026-07-14",
+   "service": "estudiantes",
+   "peticiones": 163
+  },
+  {
+   "fecha": "2026-07-14",
+   "service": "gateway",
+   "peticiones": 663
+  },
+  {
+   "fecha": "2026-07-14",
+   "service": "inscripciones",
+   "peticiones": 248
+  },
+  {
+   "fecha": "2026-07-14",
+   "service": "materias",
+   "peticiones": 451
+  },
+  {
+   "fecha": "2026-07-15",
+   "service": "auth",
+   "peticiones": 173
+  },
+  {
+   "fecha": "2026-07-15",
+   "service": "estudiantes",
+   "peticiones": 148
+  },
+  {
+   "fecha": "2026-07-15",
+   "service": "gateway",
+   "peticiones": 650
+  },
+  {
+   "fecha": "2026-07-15",
+   "service": "inscripciones",
+   "peticiones": 225
+  },
+  {
+   "fecha": "2026-07-15",
+   "service": "materias",
+   "peticiones": 418
+  },
+  {
+   "fecha": "2026-07-16",
+   "service": "auth",
+   "peticiones": 160
+  },
+  {
+   "fecha": "2026-07-16",
+   "service": "estudiantes",
+   "peticiones": 142
+  },
+  {
+   "fecha": "2026-07-16",
+   "service": "gateway",
+   "peticiones": 607
+  },
+  {
+   "fecha": "2026-07-16",
+   "service": "inscripciones",
+   "peticiones": 228
+  },
+  {
+   "fecha": "2026-07-16",
+   "service": "materias",
+   "peticiones": 415
+  },
+  {
+   "fecha": "2026-07-17",
+   "service": "auth",
+   "peticiones": 130
+  },
+  {
+   "fecha": "2026-07-17",
+   "service": "estudiantes",
+   "peticiones": 134
+  },
+  {
+   "fecha": "2026-07-17",
+   "service": "gateway",
+   "peticiones": 499
+  },
+  {
+   "fecha": "2026-07-17",
+   "service": "inscripciones",
+   "peticiones": 192
+  },
+  {
+   "fecha": "2026-07-17",
+   "service": "materias",
+   "peticiones": 354
+  },
+  {
+   "fecha": "2026-07-18",
+   "service": "auth",
+   "peticiones": 92
+  },
+  {
+   "fecha": "2026-07-18",
+   "service": "estudiantes",
+   "peticiones": 78
+  },
+  {
+   "fecha": "2026-07-18",
+   "service": "gateway",
+   "peticiones": 341
+  },
+  {
+   "fecha": "2026-07-18",
+   "service": "inscripciones",
+   "peticiones": 122
+  },
+  {
+   "fecha": "2026-07-18",
+   "service": "materias",
+   "peticiones": 230
+  },
+  {
+   "fecha": "2026-07-19",
+   "service": "auth",
+   "peticiones": 42
+  },
+  {
+   "fecha": "2026-07-19",
+   "service": "estudiantes",
+   "peticiones": 34
+  },
+  {
+   "fecha": "2026-07-19",
+   "service": "gateway",
+   "peticiones": 167
+  },
+  {
+   "fecha": "2026-07-19",
+   "service": "inscripciones",
+   "peticiones": 62
+  },
+  {
+   "fecha": "2026-07-19",
+   "service": "materias",
+   "peticiones": 103
+  },
+  {
+   "fecha": "2026-07-20",
+   "service": "auth",
+   "peticiones": 131
+  },
+  {
+   "fecha": "2026-07-20",
+   "service": "estudiantes",
+   "peticiones": 112
+  },
+  {
+   "fecha": "2026-07-20",
+   "service": "gateway",
+   "peticiones": 484
+  },
+  {
+   "fecha": "2026-07-20",
+   "service": "inscripciones",
+   "peticiones": 169
+  },
+  {
+   "fecha": "2026-07-20",
+   "service": "materias",
+   "peticiones": 306
+  },
+  {
+   "fecha": "2026-07-21",
+   "service": "auth",
+   "peticiones": 136
+  },
+  {
+   "fecha": "2026-07-21",
+   "service": "estudiantes",
+   "peticiones": 112
+  },
+  {
+   "fecha": "2026-07-21",
+   "service": "gateway",
+   "peticiones": 503
+  },
+  {
+   "fecha": "2026-07-21",
+   "service": "inscripciones",
+   "peticiones": 186
+  },
+  {
+   "fecha": "2026-07-21",
+   "service": "materias",
+   "peticiones": 338
+  },
+  {
+   "fecha": "2026-07-22",
+   "service": "auth",
+   "peticiones": 152
+  },
+  {
+   "fecha": "2026-07-22",
+   "service": "estudiantes",
+   "peticiones": 144
+  },
+  {
+   "fecha": "2026-07-22",
+   "service": "gateway",
+   "peticiones": 612
+  },
+  {
+   "fecha": "2026-07-22",
+   "service": "inscripciones",
+   "peticiones": 228
+  },
+  {
+   "fecha": "2026-07-22",
+   "service": "materias",
+   "peticiones": 401
+  },
+  {
+   "fecha": "2026-07-23",
+   "service": "auth",
+   "peticiones": 143
+  },
+  {
+   "fecha": "2026-07-23",
+   "service": "estudiantes",
+   "peticiones": 139
+  },
+  {
+   "fecha": "2026-07-23",
+   "service": "gateway",
+   "peticiones": 549
+  },
+  {
+   "fecha": "2026-07-23",
+   "service": "inscripciones",
+   "peticiones": 207
+  },
+  {
+   "fecha": "2026-07-23",
+   "service": "materias",
+   "peticiones": 388
+  },
+  {
+   "fecha": "2026-07-24",
+   "service": "auth",
+   "peticiones": 124
+  },
+  {
+   "fecha": "2026-07-24",
+   "service": "estudiantes",
+   "peticiones": 102
+  },
+  {
+   "fecha": "2026-07-24",
+   "service": "gateway",
+   "peticiones": 479
+  },
+  {
+   "fecha": "2026-07-24",
+   "service": "inscripciones",
+   "peticiones": 169
+  },
+  {
+   "fecha": "2026-07-24",
+   "service": "materias",
+   "peticiones": 296
+  },
+  {
+   "fecha": "2026-07-25",
+   "service": "auth",
+   "peticiones": 67
+  },
+  {
+   "fecha": "2026-07-25",
+   "service": "estudiantes",
+   "peticiones": 71
+  },
+  {
+   "fecha": "2026-07-25",
+   "service": "gateway",
+   "peticiones": 257
+  },
+  {
+   "fecha": "2026-07-25",
+   "service": "inscripciones",
+   "peticiones": 100
+  },
+  {
+   "fecha": "2026-07-25",
+   "service": "materias",
+   "peticiones": 191
+  },
+  {
+   "fecha": "2026-07-26",
+   "service": "auth",
+   "peticiones": 55
+  },
+  {
+   "fecha": "2026-07-26",
+   "service": "estudiantes",
+   "peticiones": 47
+  },
+  {
+   "fecha": "2026-07-26",
+   "service": "gateway",
+   "peticiones": 205
+  },
+  {
+   "fecha": "2026-07-26",
+   "service": "inscripciones",
+   "peticiones": 79
+  },
+  {
+   "fecha": "2026-07-26",
+   "service": "materias",
+   "peticiones": 117
+  },
+  {
+   "fecha": "2026-07-27",
+   "service": "auth",
+   "peticiones": 131
+  },
+  {
+   "fecha": "2026-07-27",
+   "service": "estudiantes",
+   "peticiones": 113
+  },
+  {
+   "fecha": "2026-07-27",
+   "service": "gateway",
+   "peticiones": 456
+  },
+  {
+   "fecha": "2026-07-27",
+   "service": "inscripciones",
+   "peticiones": 171
+  },
+  {
+   "fecha": "2026-07-27",
+   "service": "materias",
+   "peticiones": 300
+  },
+  {
+   "fecha": "2026-07-28",
+   "service": "auth",
+   "peticiones": 168
+  },
+  {
+   "fecha": "2026-07-28",
+   "service": "estudiantes",
+   "peticiones": 173
+  },
+  {
+   "fecha": "2026-07-28",
+   "service": "gateway",
+   "peticiones": 691
+  },
+  {
+   "fecha": "2026-07-28",
+   "service": "inscripciones",
+   "peticiones": 271
+  },
+  {
+   "fecha": "2026-07-28",
+   "service": "materias",
+   "peticiones": 477
+  },
+  {
+   "fecha": "2026-07-29",
+   "service": "auth",
+   "peticiones": 169
+  },
+  {
+   "fecha": "2026-07-29",
+   "service": "estudiantes",
+   "peticiones": 162
+  },
+  {
+   "fecha": "2026-07-29",
+   "service": "gateway",
+   "peticiones": 679
+  },
+  {
+   "fecha": "2026-07-29",
+   "service": "inscripciones",
+   "peticiones": 251
+  },
+  {
+   "fecha": "2026-07-29",
+   "service": "materias",
+   "peticiones": 481
+  },
+  {
+   "fecha": "2026-07-30",
+   "service": "auth",
+   "peticiones": 143
+  },
+  {
+   "fecha": "2026-07-30",
+   "service": "estudiantes",
+   "peticiones": 127
+  },
+  {
+   "fecha": "2026-07-30",
+   "service": "gateway",
+   "peticiones": 532
+  },
+  {
+   "fecha": "2026-07-30",
+   "service": "inscripciones",
+   "peticiones": 192
+  },
+  {
+   "fecha": "2026-07-30",
+   "service": "materias",
+   "peticiones": 352
+  },
+  {
+   "fecha": "2026-07-31",
+   "service": "auth",
+   "peticiones": 144
+  },
+  {
+   "fecha": "2026-07-31",
+   "service": "estudiantes",
+   "peticiones": 144
+  },
+  {
+   "fecha": "2026-07-31",
+   "service": "gateway",
+   "peticiones": 562
+  },
+  {
+   "fecha": "2026-07-31",
+   "service": "inscripciones",
+   "peticiones": 203
+  },
+  {
+   "fecha": "2026-07-31",
+   "service": "materias",
+   "peticiones": 390
+  },
+  {
+   "fecha": "2026-08-01",
+   "service": "auth",
+   "peticiones": 37
+  },
+  {
+   "fecha": "2026-08-01",
+   "service": "estudiantes",
+   "peticiones": 35
+  },
+  {
+   "fecha": "2026-08-01",
+   "service": "gateway",
+   "peticiones": 134
+  },
+  {
+   "fecha": "2026-08-01",
+   "service": "inscripciones",
+   "peticiones": 49
+  },
+  {
+   "fecha": "2026-08-01",
+   "service": "materias",
+   "peticiones": 93
+  }
+ ],
+ "picos": [
+  {
+   "minuto": "2026-02-09T13:09:00Z",
+   "rpm": 204
+  },
+  {
+   "minuto": "2026-02-09T13:08:00Z",
+   "rpm": 196
+  },
+  {
+   "minuto": "2026-02-09T13:05:00Z",
+   "rpm": 176
+  },
+  {
+   "minuto": "2026-02-09T13:07:00Z",
+   "rpm": 174
+  },
+  {
+   "minuto": "2026-02-09T13:10:00Z",
+   "rpm": 167
+  },
+  {
+   "minuto": "2026-02-09T13:04:00Z",
+   "rpm": 159
+  },
+  {
+   "minuto": "2026-02-09T13:06:00Z",
+   "rpm": 154
+  },
+  {
+   "minuto": "2026-02-09T13:03:00Z",
+   "rpm": 143
+  }
+ ],
+ "ritmo": {
+  "promedio_semestre_rpm": 1.6363934676,
+  "promedio_minutos_activos_rpm": 4.2571147795,
+  "minutos_pico": 42,
+  "minutos_activos": 100741
+ },
+ "apertura": [
+  {
+   "hora_utc": 13,
+   "intentos": 4777
+  },
+  {
+   "hora_utc": 14,
+   "intentos": 2168
+  },
+  {
+   "hora_utc": 15,
+   "intentos": 1085
+  },
+  {
+   "hora_utc": 16,
+   "intentos": 484
+  },
+  {
+   "hora_utc": 17,
+   "intentos": 181
+  },
+  {
+   "hora_utc": 18,
+   "intentos": 74
+  },
+  {
+   "hora_utc": 19,
+   "intentos": 43
+  },
+  {
+   "hora_utc": 20,
+   "intentos": 27
+  },
+  {
+   "hora_utc": 21,
+   "intentos": 19
+  }
+ ],
+ "inscripcion": [
+  {
+   "fecha": "2026-02-09",
+   "intentos": 8858,
+   "creadas": 7601,
+   "pct_409": 9.4
+  },
+  {
+   "fecha": "2026-02-13",
+   "intentos": 5536,
+   "creadas": 2640,
+   "pct_409": 50.6
+  },
+  {
+   "fecha": "2026-02-10",
+   "intentos": 2261,
+   "creadas": 1585,
+   "pct_409": 27.2
+  },
+  {
+   "fecha": "2026-02-12",
+   "intentos": 1632,
+   "creadas": 1020,
+   "pct_409": 35.8
+  },
+  {
+   "fecha": "2026-02-11",
+   "intentos": 1341,
+   "creadas": 854,
+   "pct_409": 34.2
+  },
+  {
+   "fecha": "2026-02-17",
+   "intentos": 593,
+   "creadas": 354,
+   "pct_409": 37.6
+  }
+ ],
+ "mezcla": [
+  {
+   "service": "materias",
+   "method": "GET",
+   "route": "/api/courses/{id}",
+   "n": 199848
+  },
+  {
+   "service": "gateway",
+   "method": "POST",
+   "route": "/api/auth/login",
+   "n": 108070
+  },
+  {
+   "service": "auth",
+   "method": "POST",
+   "route": "/api/auth/login",
+   "n": 108070
+  },
+  {
+   "service": "estudiantes",
+   "method": "GET",
+   "route": "/api/students/{id}",
+   "n": 99607
+  },
+  {
+   "service": "gateway",
+   "method": "GET",
+   "route": "/api/students/{id}/detalle",
+   "n": 74852
+  },
+  {
+   "service": "inscripciones",
+   "method": "GET",
+   "route": "/api/enrollments",
+   "n": 74852
+  },
+  {
+   "service": "inscripciones",
+   "method": "GET",
+   "route": "/api/grades",
+   "n": 73936
+  },
+  {
+   "service": "gateway",
+   "method": "GET",
+   "route": "/api/grades",
+   "n": 73936
+  },
+  {
+   "service": "gateway",
+   "method": "GET",
+   "route": "/api/subjects",
+   "n": 58502
+  },
+  {
+   "service": "materias",
+   "method": "GET",
+   "route": "/api/subjects/{id}/pdf-url",
+   "n": 38905
+  },
+  {
+   "service": "gateway",
+   "method": "GET",
+   "route": "/api/subjects/{id}/pdf-url",
+   "n": 38905
+  },
+  {
+   "service": "gateway",
+   "method": "GET",
+   "route": "/api/courses/{id}",
+   "n": 37286
+  },
+  {
+   "service": "inscripciones",
+   "method": "POST",
+   "route": "/api/enrollments",
+   "n": 25392
+  },
+  {
+   "service": "gateway",
+   "method": "POST",
+   "route": "/api/enrollments",
+   "n": 25392
+  },
+  {
+   "service": "materias",
+   "method": "GET",
+   "route": "/api/subjects",
+   "n": 25074
+  },
+  {
+   "service": "gateway",
+   "method": "PUT",
+   "route": "/api/enrollments/{id}",
+   "n": 4167
+  },
+  {
+   "service": "inscripciones",
+   "method": "PUT",
+   "route": "/api/enrollments/{id}",
+   "n": 4167
+  },
+  {
+   "service": "gateway",
+   "method": "POST",
+   "route": "/api/students/{id}/photo",
+   "n": 3969
+  },
+  {
+   "service": "estudiantes",
+   "method": "POST",
+   "route": "/api/students/{id}/photo",
+   "n": 3969
+  },
+  {
+   "service": "gateway",
+   "method": "PUT",
+   "route": "/api/grades/{id}",
+   "n": 3334
+  },
+  {
+   "service": "inscripciones",
+   "method": "PUT",
+   "route": "/api/grades/{id}",
+   "n": 3334
+  },
+  {
+   "service": "gateway",
+   "method": "PUT",
+   "route": "/api/courses/{id}",
+   "n": 323
+  },
+  {
+   "service": "materias",
+   "method": "PUT",
+   "route": "/api/courses/{id}",
+   "n": 323
+  },
+  {
+   "service": "materias",
+   "method": "POST",
+   "route": "/api/courses",
+   "n": 130
+  },
+  {
+   "service": "gateway",
+   "method": "POST",
+   "route": "/api/courses",
+   "n": 130
+  }
+ ],
+ "calidad": [
+  {
+   "ambito": "POST /api/enrollments",
+   "franja": "pico",
+   "n": 3820,
+   "p50_ms": 368.0,
+   "p95_ms": 1069.0,
+   "pct_409": 7.23,
+   "pct_5xx": 1.36
+  },
+  {
+   "ambito": "POST /api/enrollments",
+   "franja": "normal",
+   "n": 21572,
+   "p50_ms": 153.0,
+   "p95_ms": 281.0,
+   "pct_409": 32.06,
+   "pct_5xx": 0.1
+  },
+  {
+   "ambito": "todas las peticiones",
+   "franja": "pico",
+   "n": 5248,
+   "p50_ms": 308.0,
+   "p95_ms": 966.0,
+   "pct_409": 5.26,
+   "pct_5xx": 0.99
+  },
+  {
+   "ambito": "todas las peticiones",
+   "franja": "normal",
+   "n": 423618,
+   "p50_ms": 68.0,
+   "p95_ms": 201.0,
+   "pct_409": 1.63,
+   "pct_5xx": 0.01
+  }
+ ],
+ "embudo": {
+  "login": 3000,
+  "ve_materias": 3000,
+  "ve_detalle": 2995,
+  "inscribe": 2997
+ },
+ "calor": [
+  {
+   "dia": 0,
+   "hora": 0,
+   "peticiones": 1662
+  },
+  {
+   "dia": 0,
+   "hora": 1,
+   "peticiones": 2141
+  },
+  {
+   "dia": 0,
+   "hora": 2,
+   "peticiones": 1819
+  },
+  {
+   "dia": 0,
+   "hora": 3,
+   "peticiones": 1014
+  },
+  {
+   "dia": 0,
+   "hora": 4,
+   "peticiones": 512
+  },
+  {
+   "dia": 0,
+   "hora": 5,
+   "peticiones": 80
+  },
+  {
+   "dia": 0,
+   "hora": 6,
+   "peticiones": 18
+  },
+  {
+   "dia": 0,
+   "hora": 7,
+   "peticiones": 50
+  },
+  {
+   "dia": 0,
+   "hora": 8,
+   "peticiones": 17
+  },
+  {
+   "dia": 0,
+   "hora": 9,
+   "peticiones": 42
+  },
+  {
+   "dia": 0,
+   "hora": 10,
+   "peticiones": 61
+  },
+  {
+   "dia": 0,
+   "hora": 11,
+   "peticiones": 190
+  },
+  {
+   "dia": 0,
+   "hora": 12,
+   "peticiones": 444
+  },
+  {
+   "dia": 0,
+   "hora": 13,
+   "peticiones": 1008
+  },
+  {
+   "dia": 0,
+   "hora": 14,
+   "peticiones": 1370
+  },
+  {
+   "dia": 0,
+   "hora": 15,
+   "peticiones": 1798
+  },
+  {
+   "dia": 0,
+   "hora": 16,
+   "peticiones": 1894
+  },
+  {
+   "dia": 0,
+   "hora": 17,
+   "peticiones": 1579
+  },
+  {
+   "dia": 0,
+   "hora": 18,
+   "peticiones": 1239
+  },
+  {
+   "dia": 0,
+   "hora": 19,
+   "peticiones": 1495
+  },
+  {
+   "dia": 0,
+   "hora": 20,
+   "peticiones": 2037
+  },
+  {
+   "dia": 0,
+   "hora": 21,
+   "peticiones": 1851
+  },
+  {
+   "dia": 0,
+   "hora": 22,
+   "peticiones": 1518
+  },
+  {
+   "dia": 0,
+   "hora": 23,
+   "peticiones": 1307
+  },
+  {
+   "dia": 1,
+   "hora": 0,
+   "peticiones": 1524
+  },
+  {
+   "dia": 1,
+   "hora": 1,
+   "peticiones": 1679
+  },
+  {
+   "dia": 1,
+   "hora": 2,
+   "peticiones": 1313
+  },
+  {
+   "dia": 1,
+   "hora": 3,
+   "peticiones": 861
+  },
+  {
+   "dia": 1,
+   "hora": 4,
+   "peticiones": 373
+  },
+  {
+   "dia": 1,
+   "hora": 5,
+   "peticiones": 251
+  },
+  {
+   "dia": 1,
+   "hora": 6,
+   "peticiones": 152
+  },
+  {
+   "dia": 1,
+   "hora": 7,
+   "peticiones": 130
+  },
+  {
+   "dia": 1,
+   "hora": 8,
+   "peticiones": 96
+  },
+  {
+   "dia": 1,
+   "hora": 9,
+   "peticiones": 42
+  },
+  {
+   "dia": 1,
+   "hora": 10,
+   "peticiones": 254
+  },
+  {
+   "dia": 1,
+   "hora": 11,
+   "peticiones": 922
+  },
+  {
+   "dia": 1,
+   "hora": 12,
+   "peticiones": 1711
+  },
+  {
+   "dia": 1,
+   "hora": 13,
+   "peticiones": 9636
+  },
+  {
+   "dia": 1,
+   "hora": 14,
+   "peticiones": 7755
+  },
+  {
+   "dia": 1,
+   "hora": 15,
+   "peticiones": 6791
+  },
+  {
+   "dia": 1,
+   "hora": 16,
+   "peticiones": 6254
+  },
+  {
+   "dia": 1,
+   "hora": 17,
+   "peticiones": 4964
+  },
+  {
+   "dia": 1,
+   "hora": 18,
+   "peticiones": 4223
+  },
+  {
+   "dia": 1,
+   "hora": 19,
+   "peticiones": 4851
+  },
+  {
+   "dia": 1,
+   "hora": 20,
+   "peticiones": 5772
+  },
+  {
+   "dia": 1,
+   "hora": 21,
+   "peticiones": 5777
+  },
+  {
+   "dia": 1,
+   "hora": 22,
+   "peticiones": 4859
+  },
+  {
+   "dia": 1,
+   "hora": 23,
+   "peticiones": 4213
+  },
+  {
+   "dia": 2,
+   "hora": 0,
+   "peticiones": 3965
+  },
+  {
+   "dia": 2,
+   "hora": 1,
+   "peticiones": 4786
+  },
+  {
+   "dia": 2,
+   "hora": 2,
+   "peticiones": 4153
+  },
+  {
+   "dia": 2,
+   "hora": 3,
+   "peticiones": 2627
+  },
+  {
+   "dia": 2,
+   "hora": 4,
+   "peticiones": 1238
+  },
+  {
+   "dia": 2,
+   "hora": 5,
+   "peticiones": 271
+  },
+  {
+   "dia": 2,
+   "hora": 6,
+   "peticiones": 179
+  },
+  {
+   "dia": 2,
+   "hora": 7,
+   "peticiones": 94
+  },
+  {
+   "dia": 2,
+   "hora": 8,
+   "peticiones": 127
+  },
+  {
+   "dia": 2,
+   "hora": 9,
+   "peticiones": 84
+  },
+  {
+   "dia": 2,
+   "hora": 10,
+   "peticiones": 210
+  },
+  {
+   "dia": 2,
+   "hora": 11,
+   "peticiones": 684
+  },
+  {
+   "dia": 2,
+   "hora": 12,
+   "peticiones": 1609
+  },
+  {
+   "dia": 2,
+   "hora": 13,
+   "peticiones": 4064
+  },
+  {
+   "dia": 2,
+   "hora": 14,
+   "peticiones": 5216
+  },
+  {
+   "dia": 2,
+   "hora": 15,
+   "peticiones": 6097
+  },
+  {
+   "dia": 2,
+   "hora": 16,
+   "peticiones": 6112
+  },
+  {
+   "dia": 2,
+   "hora": 17,
+   "peticiones": 5457
+  },
+  {
+   "dia": 2,
+   "hora": 18,
+   "peticiones": 4701
+  },
+  {
+   "dia": 2,
+   "hora": 19,
+   "peticiones": 5289
+  },
+  {
+   "dia": 2,
+   "hora": 20,
+   "peticiones": 6162
+  },
+  {
+   "dia": 2,
+   "hora": 21,
+   "peticiones": 6150
+  },
+  {
+   "dia": 2,
+   "hora": 22,
+   "peticiones": 5035
+  },
+  {
+   "dia": 2,
+   "hora": 23,
+   "peticiones": 4220
+  },
+  {
+   "dia": 3,
+   "hora": 0,
+   "peticiones": 4240
+  },
+  {
+   "dia": 3,
+   "hora": 1,
+   "peticiones": 5152
+  },
+  {
+   "dia": 3,
+   "hora": 2,
+   "peticiones": 4170
+  },
+  {
+   "dia": 3,
+   "hora": 3,
+   "peticiones": 2515
+  },
+  {
+   "dia": 3,
+   "hora": 4,
+   "peticiones": 1295
+  },
+  {
+   "dia": 3,
+   "hora": 5,
+   "peticiones": 219
+  },
+  {
+   "dia": 3,
+   "hora": 6,
+   "peticiones": 154
+  },
+  {
+   "dia": 3,
+   "hora": 7,
+   "peticiones": 83
+  },
+  {
+   "dia": 3,
+   "hora": 8,
+   "peticiones": 104
+  },
+  {
+   "dia": 3,
+   "hora": 9,
+   "peticiones": 81
+  },
+  {
+   "dia": 3,
+   "hora": 10,
+   "peticiones": 225
+  },
+  {
+   "dia": 3,
+   "hora": 11,
+   "peticiones": 763
+  },
+  {
+   "dia": 3,
+   "hora": 12,
+   "peticiones": 1738
+  },
+  {
+   "dia": 3,
+   "hora": 13,
+   "peticiones": 3501
+  },
+  {
+   "dia": 3,
+   "hora": 14,
+   "peticiones": 4835
+  },
+  {
+   "dia": 3,
+   "hora": 15,
+   "peticiones": 5954
+  },
+  {
+   "dia": 3,
+   "hora": 16,
+   "peticiones": 5976
+  },
+  {
+   "dia": 3,
+   "hora": 17,
+   "peticiones": 5221
+  },
+  {
+   "dia": 3,
+   "hora": 18,
+   "peticiones": 4194
+  },
+  {
+   "dia": 3,
+   "hora": 19,
+   "peticiones": 4802
+  },
+  {
+   "dia": 3,
+   "hora": 20,
+   "peticiones": 5834
+  },
+  {
+   "dia": 3,
+   "hora": 21,
+   "peticiones": 5651
+  },
+  {
+   "dia": 3,
+   "hora": 22,
+   "peticiones": 4835
+  },
+  {
+   "dia": 3,
+   "hora": 23,
+   "peticiones": 4160
+  },
+  {
+   "dia": 4,
+   "hora": 0,
+   "peticiones": 4021
+  },
+  {
+   "dia": 4,
+   "hora": 1,
+   "peticiones": 4915
+  },
+  {
+   "dia": 4,
+   "hora": 2,
+   "peticiones": 4106
+  },
+  {
+   "dia": 4,
+   "hora": 3,
+   "peticiones": 2365
+  },
+  {
+   "dia": 4,
+   "hora": 4,
+   "peticiones": 1187
+  },
+  {
+   "dia": 4,
+   "hora": 5,
+   "peticiones": 218
+  },
+  {
+   "dia": 4,
+   "hora": 6,
+   "peticiones": 154
+  },
+  {
+   "dia": 4,
+   "hora": 7,
+   "peticiones": 103
+  },
+  {
+   "dia": 4,
+   "hora": 8,
+   "peticiones": 64
+  },
+  {
+   "dia": 4,
+   "hora": 9,
+   "peticiones": 79
+  },
+  {
+   "dia": 4,
+   "hora": 10,
+   "peticiones": 222
+  },
+  {
+   "dia": 4,
+   "hora": 11,
+   "peticiones": 766
+  },
+  {
+   "dia": 4,
+   "hora": 12,
+   "peticiones": 1587
+  },
+  {
+   "dia": 4,
+   "hora": 13,
+   "peticiones": 3148
+  },
+  {
+   "dia": 4,
+   "hora": 14,
+   "peticiones": 4630
+  },
+  {
+   "dia": 4,
+   "hora": 15,
+   "peticiones": 5652
+  },
+  {
+   "dia": 4,
+   "hora": 16,
+   "peticiones": 5591
+  },
+  {
+   "dia": 4,
+   "hora": 17,
+   "peticiones": 4645
+  },
+  {
+   "dia": 4,
+   "hora": 18,
+   "peticiones": 3900
+  },
+  {
+   "dia": 4,
+   "hora": 19,
+   "peticiones": 4370
+  },
+  {
+   "dia": 4,
+   "hora": 20,
+   "peticiones": 5702
+  },
+  {
+   "dia": 4,
+   "hora": 21,
+   "peticiones": 5422
+  },
+  {
+   "dia": 4,
+   "hora": 22,
+   "peticiones": 4381
+  },
+  {
+   "dia": 4,
+   "hora": 23,
+   "peticiones": 3873
+  },
+  {
+   "dia": 5,
+   "hora": 0,
+   "peticiones": 3716
+  },
+  {
+   "dia": 5,
+   "hora": 1,
+   "peticiones": 4385
+  },
+  {
+   "dia": 5,
+   "hora": 2,
+   "peticiones": 3920
+  },
+  {
+   "dia": 5,
+   "hora": 3,
+   "peticiones": 2327
+  },
+  {
+   "dia": 5,
+   "hora": 4,
+   "peticiones": 1114
+  },
+  {
+   "dia": 5,
+   "hora": 5,
+   "peticiones": 143
+  },
+  {
+   "dia": 5,
+   "hora": 6,
+   "peticiones": 137
+  },
+  {
+   "dia": 5,
+   "hora": 7,
+   "peticiones": 76
+  },
+  {
+   "dia": 5,
+   "hora": 8,
+   "peticiones": 82
+  },
+  {
+   "dia": 5,
+   "hora": 9,
+   "peticiones": 64
+  },
+  {
+   "dia": 5,
+   "hora": 10,
+   "peticiones": 201
+  },
+  {
+   "dia": 5,
+   "hora": 11,
+   "peticiones": 653
+  },
+  {
+   "dia": 5,
+   "hora": 12,
+   "peticiones": 1187
+  },
+  {
+   "dia": 5,
+   "hora": 13,
+   "peticiones": 2765
+  },
+  {
+   "dia": 5,
+   "hora": 14,
+   "peticiones": 3979
+  },
+  {
+   "dia": 5,
+   "hora": 15,
+   "peticiones": 4462
+  },
+  {
+   "dia": 5,
+   "hora": 16,
+   "peticiones": 4457
+  },
+  {
+   "dia": 5,
+   "hora": 17,
+   "peticiones": 3772
+  },
+  {
+   "dia": 5,
+   "hora": 18,
+   "peticiones": 3929
+  },
+  {
+   "dia": 5,
+   "hora": 19,
+   "peticiones": 4510
+  },
+  {
+   "dia": 5,
+   "hora": 20,
+   "peticiones": 6280
+  },
+  {
+   "dia": 5,
+   "hora": 21,
+   "peticiones": 8182
+  },
+  {
+   "dia": 5,
+   "hora": 22,
+   "peticiones": 3924
+  },
+  {
+   "dia": 5,
+   "hora": 23,
+   "peticiones": 3081
+  },
+  {
+   "dia": 6,
+   "hora": 0,
+   "peticiones": 3197
+  },
+  {
+   "dia": 6,
+   "hora": 1,
+   "peticiones": 3758
+  },
+  {
+   "dia": 6,
+   "hora": 2,
+   "peticiones": 3170
+  },
+  {
+   "dia": 6,
+   "hora": 3,
+   "peticiones": 1920
+  },
+  {
+   "dia": 6,
+   "hora": 4,
+   "peticiones": 977
+  },
+  {
+   "dia": 6,
+   "hora": 5,
+   "peticiones": 149
+  },
+  {
+   "dia": 6,
+   "hora": 6,
+   "peticiones": 45
+  },
+  {
+   "dia": 6,
+   "hora": 7,
+   "peticiones": 54
+  },
+  {
+   "dia": 6,
+   "hora": 8,
+   "peticiones": 27
+  },
+  {
+   "dia": 6,
+   "hora": 9,
+   "peticiones": 20
+  },
+  {
+   "dia": 6,
+   "hora": 10,
+   "peticiones": 78
+  },
+  {
+   "dia": 6,
+   "hora": 11,
+   "peticiones": 299
+  },
+  {
+   "dia": 6,
+   "hora": 12,
+   "peticiones": 565
+  },
+  {
+   "dia": 6,
+   "hora": 13,
+   "peticiones": 1474
+  },
+  {
+   "dia": 6,
+   "hora": 14,
+   "peticiones": 2005
+  },
+  {
+   "dia": 6,
+   "hora": 15,
+   "peticiones": 2494
+  },
+  {
+   "dia": 6,
+   "hora": 16,
+   "peticiones": 2246
+  },
+  {
+   "dia": 6,
+   "hora": 17,
+   "peticiones": 1861
+  },
+  {
+   "dia": 6,
+   "hora": 18,
+   "peticiones": 1736
+  },
+  {
+   "dia": 6,
+   "hora": 19,
+   "peticiones": 1910
+  },
+  {
+   "dia": 6,
+   "hora": 20,
+   "peticiones": 2411
+  },
+  {
+   "dia": 6,
+   "hora": 21,
+   "peticiones": 2492
+  },
+  {
+   "dia": 6,
+   "hora": 22,
+   "peticiones": 2173
+  },
+  {
+   "dia": 6,
+   "hora": 23,
+   "peticiones": 1577
+  }
+ ],
+ "mensual": [
+  {
+   "mes": "2026-02",
+   "peticiones": 75956,
+   "usuarios": 3150,
+   "p50_ms": 86.0,
+   "p95_ms": 338.0,
+   "pct_5xx": 0.1,
+   "inscripciones": 17302,
+   "pico_rpm": 204
+  },
+  {
+   "mes": "2026-03",
+   "peticiones": 55027,
+   "usuarios": 2922,
+   "p50_ms": 61.0,
+   "p95_ms": 175.0,
+   "pct_5xx": 0.0,
+   "inscripciones": 163,
+   "pico_rpm": 20
+  },
+  {
+   "mes": "2026-04",
+   "peticiones": 72990,
+   "usuarios": 3059,
+   "p50_ms": 67.0,
+   "p95_ms": 193.0,
+   "pct_5xx": 0.02,
+   "inscripciones": 0,
+   "pico_rpm": 22
+  },
+  {
+   "mes": "2026-05",
+   "peticiones": 71763,
+   "usuarios": 3065,
+   "p50_ms": 68.0,
+   "p95_ms": 197.0,
+   "pct_5xx": 0.0,
+   "inscripciones": 0,
+   "pico_rpm": 24
+  },
+  {
+   "mes": "2026-06",
+   "peticiones": 89834,
+   "usuarios": 3113,
+   "p50_ms": 69.0,
+   "p95_ms": 200.0,
+   "pct_5xx": 0.0,
+   "inscripciones": 0,
+   "pico_rpm": 25
+  },
+  {
+   "mes": "2026-07",
+   "peticiones": 63162,
+   "usuarios": 3040,
+   "p50_ms": 65.0,
+   "p95_ms": 171.0,
+   "pct_5xx": 0.0,
+   "inscripciones": 0,
+   "pico_rpm": 29
+  },
+  {
+   "mes": "2026-08",
+   "peticiones": 134,
+   "usuarios": 37,
+   "p50_ms": 66.0,
+   "p95_ms": 167.0,
+   "pct_5xx": 0.0,
+   "inscripciones": 0,
+   "pico_rpm": 5
+  }
+ ],
+ "categorias": [
+  {
+   "mes": "2026-02",
+   "categoria": "Catálogo",
+   "n": 12916
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Cursos",
+   "n": 9110
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Detalle estudiante",
+   "n": 4658
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Foto",
+   "n": 1417
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Inscripciones",
+   "n": 29158
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Login",
+   "n": 16102
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "Notas",
+   "n": 901
+  },
+  {
+   "mes": "2026-02",
+   "categoria": "PDF",
+   "n": 1694
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Catálogo",
+   "n": 10899
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Cursos",
+   "n": 6716
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Detalle estudiante",
+   "n": 10007
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Foto",
+   "n": 434
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Inscripciones",
+   "n": 401
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Login",
+   "n": 14462
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "Notas",
+   "n": 7931
+  },
+  {
+   "mes": "2026-03",
+   "categoria": "PDF",
+   "n": 4177
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Catálogo",
+   "n": 10400
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Cursos",
+   "n": 6468
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Detalle estudiante",
+   "n": 14576
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Foto",
+   "n": 530
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Login",
+   "n": 19083
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "Notas",
+   "n": 13794
+  },
+  {
+   "mes": "2026-04",
+   "categoria": "PDF",
+   "n": 8139
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Catálogo",
+   "n": 9613
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Cursos",
+   "n": 6043
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Detalle estudiante",
+   "n": 14437
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Foto",
+   "n": 544
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Login",
+   "n": 18611
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "Notas",
+   "n": 13907
+  },
+  {
+   "mes": "2026-05",
+   "categoria": "PDF",
+   "n": 8608
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Catálogo",
+   "n": 10593
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Cursos",
+   "n": 6726
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Detalle estudiante",
+   "n": 18683
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Foto",
+   "n": 666
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Login",
+   "n": 23394
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "Notas",
+   "n": 18268
+  },
+  {
+   "mes": "2026-06",
+   "categoria": "PDF",
+   "n": 11504
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Catálogo",
+   "n": 4057
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Cursos",
+   "n": 2662
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Detalle estudiante",
+   "n": 12459
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Foto",
+   "n": 375
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Login",
+   "n": 16381
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "Notas",
+   "n": 22452
+  },
+  {
+   "mes": "2026-07",
+   "categoria": "PDF",
+   "n": 4776
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Catálogo",
+   "n": 24
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Cursos",
+   "n": 14
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Detalle estudiante",
+   "n": 32
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Foto",
+   "n": 3
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Login",
+   "n": 37
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "Notas",
+   "n": 17
+  },
+  {
+   "mes": "2026-08",
+   "categoria": "PDF",
+   "n": 7
+  }
+ ],
+ "semanal": [
+  {
+   "fecha": "2026-01-26",
+   "peticiones": 62,
+   "usuarios": 18
+  },
+  {
+   "fecha": "2026-02-02",
+   "peticiones": 1962,
+   "usuarios": 512
+  },
+  {
+   "fecha": "2026-02-09",
+   "peticiones": 38949,
+   "usuarios": 3080
+  },
+  {
+   "fecha": "2026-02-16",
+   "peticiones": 18069,
+   "usuarios": 2185
+  },
+  {
+   "fecha": "2026-02-23",
+   "peticiones": 18196,
+   "usuarios": 2270
+  },
+  {
+   "fecha": "2026-03-02",
+   "peticiones": 11252,
+   "usuarios": 1718
+  },
+  {
+   "fecha": "2026-03-09",
+   "peticiones": 11478,
+   "usuarios": 1722
+  },
+  {
+   "fecha": "2026-03-16",
+   "peticiones": 11393,
+   "usuarios": 1694
+  },
+  {
+   "fecha": "2026-03-23",
+   "peticiones": 10958,
+   "usuarios": 1704
+  },
+  {
+   "fecha": "2026-03-30",
+   "peticiones": 25087,
+   "usuarios": 2544
+  },
+  {
+   "fecha": "2026-04-06",
+   "peticiones": 25565,
+   "usuarios": 2573
+  },
+  {
+   "fecha": "2026-04-13",
+   "peticiones": 11796,
+   "usuarios": 1733
+  },
+  {
+   "fecha": "2026-04-20",
+   "peticiones": 11409,
+   "usuarios": 1723
+  },
+  {
+   "fecha": "2026-04-27",
+   "peticiones": 11121,
+   "usuarios": 1678
+  },
+  {
+   "fecha": "2026-05-04",
+   "peticiones": 11208,
+   "usuarios": 1696
+  },
+  {
+   "fecha": "2026-05-11",
+   "peticiones": 23538,
+   "usuarios": 2516
+  },
+  {
+   "fecha": "2026-05-18",
+   "peticiones": 23154,
+   "usuarios": 2484
+  },
+  {
+   "fecha": "2026-05-25",
+   "peticiones": 10539,
+   "usuarios": 1633
+  },
+  {
+   "fecha": "2026-06-01",
+   "peticiones": 10142,
+   "usuarios": 1606
+  },
+  {
+   "fecha": "2026-06-08",
+   "peticiones": 10624,
+   "usuarios": 1668
+  },
+  {
+   "fecha": "2026-06-15",
+   "peticiones": 29536,
+   "usuarios": 2695
+  },
+  {
+   "fecha": "2026-06-22",
+   "peticiones": 29602,
+   "usuarios": 2691
+  },
+  {
+   "fecha": "2026-06-29",
+   "peticiones": 29420,
+   "usuarios": 2652
+  },
+  {
+   "fecha": "2026-07-06",
+   "peticiones": 33888,
+   "usuarios": 2754
+  },
+  {
+   "fecha": "2026-07-13",
+   "peticiones": 3775,
+   "usuarios": 813
+  },
+  {
+   "fecha": "2026-07-20",
+   "peticiones": 3089,
+   "usuarios": 688
+  },
+  {
+   "fecha": "2026-07-27",
+   "peticiones": 3054,
+   "usuarios": 677
+  }
+ ],
+ "ventana": [
+  {
+   "fecha": "2026-02-09",
+   "intentos": 8858,
+   "creadas": 7601,
+   "cupo_agotado": 833,
+   "errores": 61
+  },
+  {
+   "fecha": "2026-02-10",
+   "intentos": 2261,
+   "creadas": 1585,
+   "cupo_agotado": 614,
+   "errores": 1
+  },
+  {
+   "fecha": "2026-02-11",
+   "intentos": 1341,
+   "creadas": 854,
+   "cupo_agotado": 459,
+   "errores": 1
+  },
+  {
+   "fecha": "2026-02-12",
+   "intentos": 1632,
+   "creadas": 1020,
+   "cupo_agotado": 584,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-13",
+   "intentos": 5536,
+   "creadas": 2640,
+   "cupo_agotado": 2799,
+   "errores": 7
+  },
+  {
+   "fecha": "2026-02-16",
+   "intentos": 376,
+   "creadas": 194,
+   "cupo_agotado": 176,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-17",
+   "intentos": 593,
+   "creadas": 354,
+   "cupo_agotado": 223,
+   "errores": 1
+  },
+  {
+   "fecha": "2026-02-18",
+   "intentos": 530,
+   "creadas": 342,
+   "cupo_agotado": 179,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-19",
+   "intentos": 468,
+   "creadas": 287,
+   "cupo_agotado": 174,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-20",
+   "intentos": 417,
+   "creadas": 276,
+   "cupo_agotado": 135,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-21",
+   "intentos": 239,
+   "creadas": 155,
+   "cupo_agotado": 78,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-22",
+   "intentos": 209,
+   "creadas": 123,
+   "cupo_agotado": 79,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-23",
+   "intentos": 420,
+   "creadas": 278,
+   "cupo_agotado": 138,
+   "errores": 0
+  },
+  {
+   "fecha": "2026-02-24",
+   "intentos": 513,
+   "creadas": 365,
+   "cupo_agotado": 142,
+   "errores": 1
+  }
+ ],
+ "cache": [
+  {
+   "cache": "MISS",
+   "n": 25080
+  },
+  {
+   "cache": "HIT",
+   "n": 33422
+  }
+ ],
+ "epocas": [
+  {
+   "nombre": "preparacion",
+   "desde": "2026-02-01",
+   "hasta": "2026-02-08"
+  },
+  {
+   "nombre": "inscripcion",
+   "desde": "2026-02-09",
+   "hasta": "2026-02-15"
+  },
+  {
+   "nombre": "adicion_cancel",
+   "desde": "2026-02-16",
+   "hasta": "2026-03-01"
+  },
+  {
+   "nombre": "clases_1",
+   "desde": "2026-03-02",
+   "hasta": "2026-03-29"
+  },
+  {
+   "nombre": "parciales_1",
+   "desde": "2026-03-30",
+   "hasta": "2026-04-12"
+  },
+  {
+   "nombre": "clases_2",
+   "desde": "2026-04-13",
+   "hasta": "2026-05-10"
+  },
+  {
+   "nombre": "parciales_2",
+   "desde": "2026-05-11",
+   "hasta": "2026-05-24"
+  },
+  {
+   "nombre": "clases_3",
+   "desde": "2026-05-25",
+   "hasta": "2026-06-14"
+  },
+  {
+   "nombre": "finales",
+   "desde": "2026-06-15",
+   "hasta": "2026-07-05"
+  },
+  {
+   "nombre": "notas",
+   "desde": "2026-07-06",
+   "hasta": "2026-07-12"
+  },
+  {
+   "nombre": "cierre",
+   "desde": "2026-07-13",
+   "hasta": "2026-08-01"
+  }
+ ]
+}

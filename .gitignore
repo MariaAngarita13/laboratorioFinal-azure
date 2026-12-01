@@ -1,0 +1,34 @@
+target/
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+.idea/
+.vscode/
+postgres_data/
+
+# Datalake: el RAW trae cuerpos sin limpiar; nunca se versiona
+datalake/raw/*
+!datalake/raw/.gitkeep
+datalake/processed/
+datalake/quarantine/
+datalake/lake/
+datalake_sim/
+
+# Archivos privados
+.env
+.env.*
+!.env.example
+.lab4-azure.state
+
+# Dependencias
+node_modules/
+target/
+venv/
+__pycache__/
+*.pyc
+
+# Configuración local
+.idea/
+.vscode/

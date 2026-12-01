@@ -1,0 +1,265 @@
+package co.edu.uptc.apigateway.service;
+
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.ObjectNode;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.HttpStatusCode;
+import org.springframework.stereotype.Service;
+import org.springframework.web.reactive.function.client.WebClient;
+import org.springframework.web.server.ResponseStatusException;
+
+import reactor.core.publisher.Flux;
+import reactor.core.publisher.Mono;
+
+import java.util.List;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+@Service
+public class StudentDetailService {
+
+    private static final String TRACE_HEADER = "x-trace-id";
+
+    private final WebClient webClient;
+    private final ObjectMapper objectMapper;
+
+    private final String studentsUrl;
+    private final String subjectsUrl;
+    private final String enrollmentsUrl;
+
+    public StudentDetailService(
+            WebClient.Builder webClientBuilder,
+            ObjectMapper objectMapper,
+            @Value("${STUDENTS_SERVICE_URL:http://localhost:8081}") String studentsUrl,
+            @Value("${SUBJECTS_SERVICE_URL:http://localhost:8082}") String subjectsUrl,
+            @Value("${ENROLLMENTS_SERVICE_URL:http://localhost:8083}") String enrollmentsUrl) {
+
+        this.webClient = webClientBuilder.build();
+        this.objectMapper = objectMapper;
+
+        this.studentsUrl = removeTrailingSlash(studentsUrl);
+        this.subjectsUrl = removeTrailingSlash(subjectsUrl);
+        this.enrollmentsUrl = removeTrailingSlash(enrollmentsUrl);
+    }
+
+    /**
+     * B4 + trazabilidad.
+     * - El estudiante es obligatorio: si no existe responde 404; si su módulo no responde, el manejador
+     *   global lo traduce a 502 (nunca un 500 genérico).
+     * - Inscripciones, curso y docente son opcionales: si fallan o ya no existen, el campo queda en null
+     *   y la respuesta lleva "parcial": true en lugar de romperse.
+     * - traceId viaja en el encabezado x-trace-id en CADA llamada a un módulo (sin él, la traza se corta).
+     */
+    public Mono<JsonNode> getStudentDetail(Long studentId, String traceId) {
+
+        AtomicBoolean partial = new AtomicBoolean(false);
+
+        return getJson(studentsUrl + "/api/students/" + studentId, traceId)
+                .flatMap(student ->
+                        getJson(enrollmentsUrl + "/api/enrollments?studentId=" + studentId, traceId)
+                                .flatMapMany(this::extractEnrollmentsAsFlux)
+                                .flatMapSequential(enrollment -> enrichEnrollment(enrollment, traceId, partial))
+                                .collectList()
+                                .map(enrollments ->
+                                        (JsonNode) buildResponse(student, enrollments, partial.get()))
+                                .onErrorResume(error -> {
+                                    partial.set(true);
+                                    return Mono.just((JsonNode) buildResponse(student, null, true));
+                                })
+                );
+    }
+
+    private Flux<JsonNode> extractEnrollmentsAsFlux(
+            JsonNode enrollmentResponse) {
+
+        JsonNode enrollments =
+                extractEnrollments(enrollmentResponse);
+
+        if (!enrollments.isArray()) {
+            return Flux.empty();
+        }
+
+        return Flux.fromIterable(enrollments);
+    }
+
+    private Mono<JsonNode> enrichEnrollment(
+            JsonNode enrollment,
+            String traceId,
+            AtomicBoolean partial) {
+
+        Long courseId = readLong(
+                enrollment,
+                "courseId",
+                "courseID",
+                "cursoId"
+        );
+
+        ObjectNode result =
+                enrollment.deepCopy();
+
+        if (courseId == null) {
+            partial.set(true);
+            result.putNull("course");
+            result.putNull("teacher");
+            return Mono.just((JsonNode) result);
+        }
+
+        return getJson(subjectsUrl + "/api/courses/" + courseId, traceId)
+                .flatMap(course -> {
+
+                    result.set("course", course);
+
+                    Long teacherId = readLong(
+                            course,
+                            "teacherId",
+                            "teacherID",
+                            "docenteId"
+                    );
+
+                    if (teacherId == null) {
+                        result.putNull("teacher");
+                        return Mono.just((JsonNode) result);
+                    }
+
+                    return getJson(subjectsUrl + "/api/teachers/" + teacherId, traceId)
+                            .map(teacher -> {
+                                result.set("teacher", teacher);
+                                return (JsonNode) result;
+                            })
+                            .onErrorResume(error -> {
+                                partial.set(true);
+                                result.putNull("teacher");
+                                return Mono.just((JsonNode) result);
+                            });
+                })
+                .onErrorResume(error -> {
+                    partial.set(true);
+                    result.putNull("course");
+                    result.putNull("teacher");
+                    return Mono.just((JsonNode) result);
+                });
+    }
+
+    private Mono<JsonNode> getJson(String url, String traceId) {
+
+        return webClient
+                .get()
+                .uri(url)
+                .headers(headers -> {
+                    if (traceId != null && !traceId.isBlank()) {
+                        headers.set(TRACE_HEADER, traceId);
+                    }
+                })
+                .retrieve()
+                .onStatus(
+                        HttpStatusCode::isError,
+                        response ->
+                                response
+                                        .bodyToMono(String.class)
+                                        .defaultIfEmpty("")
+                                        .flatMap(body -> {
+                                            int code = response.statusCode().value();
+                                            if (code == 404) {
+                                                return Mono.<Throwable>error(new ResponseStatusException(
+                                                        HttpStatus.NOT_FOUND, "Resource not found: " + url));
+                                            }
+                                            return Mono.<Throwable>error(new ResponseStatusException(
+                                                    HttpStatus.BAD_GATEWAY,
+                                                    "Downstream service returned HTTP " + code));
+                                        })
+                )
+                .bodyToMono(JsonNode.class);
+    }
+
+    private JsonNode extractEnrollments(
+            JsonNode response) {
+
+        if (response.isArray()) {
+            return response;
+        }
+
+        if (response.has("content")
+                && response.get("content").isArray()) {
+
+            return response.get("content");
+        }
+
+        if (response.has("enrollments")
+                && response.get("enrollments").isArray()) {
+
+            return response.get("enrollments");
+        }
+
+        return objectMapper.createArrayNode();
+    }
+
+    private ObjectNode buildResponse(
+            JsonNode student,
+            List<JsonNode> enrollments,
+            boolean partial) {
+
+        ObjectNode response =
+                objectMapper.createObjectNode();
+
+        response.set("student", student);
+
+        if (enrollments == null) {
+            response.putNull("enrollments"); // módulo de Inscripciones no disponible
+        } else {
+            ArrayNode enrollmentArray = response.putArray("enrollments");
+            enrollments.forEach(enrollmentArray::add);
+        }
+
+        response.put("parcial", partial);
+
+        return response;
+    }
+
+    private Long readLong(
+            JsonNode node,
+            String... names) {
+
+        for (String name : names) {
+
+            JsonNode value =
+                    node.get(name);
+
+            if (value != null
+                    && value.isNumber()) {
+
+                return value.longValue();
+            }
+
+            if (value != null
+                    && value.isTextual()) {
+
+                try {
+
+                    return Long.parseLong(
+                            value.asText()
+                    );
+
+                } catch (NumberFormatException ignored) {
+                    // Intentar con el siguiente nombre.
+                }
+            }
+        }
+
+        return null;
+    }
+
+    private String removeTrailingSlash(
+            String url) {
+
+        return url.endsWith("/")
+                ? url.substring(
+                        0,
+                        url.length() - 1
+                )
+                : url;
+    }
+}
+

@@ -1,0 +1,55 @@
+server:
+  port: ${SERVER_PORT:8084}
+
+spring:
+  application:
+    name: auth-service
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:auth_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    open-in-view: false
+    defer-datasource-initialization: true
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  sql:
+    init:
+      mode: always
+      continue-on-error: true
+
+jwt:
+  # Secret key (at least 256 bits for HMAC-SHA256)
+  secret: ${JWT_SECRET:uptc_sistemas_distribuidos_super_secret_jwt_key_2026_lab4!}
+  expiration-ms: ${JWT_EXPIRATION_MS:86400000} # 24 hours
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+# Datalake de peticiones (guía "Guardar las transacciones del back en Parquet")
+datalake:
+  log:
+    service: auth            # nombre con el que aparece en el datalake (partición service=)
+    raw-dir: ${LOG_RAW_DIR:}   # carpeta donde se escribe el JSONL; vacío = solo salida estándar
+    stdout: ${LOG_STDOUT:true}

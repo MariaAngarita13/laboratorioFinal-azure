@@ -1,0 +1,48 @@
+server:
+  port: ${SERVER_PORT:8081}
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 15MB
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:students_db}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    defer-datasource-initialization: true
+
+  sql:
+    init:
+      mode: always
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+azure:
+  storage:
+    connection-string: ${AZURE_STORAGE_CONNECTION_STRING:}
+    container-name: ${AZURE_STORAGE_CONTAINER_NAME:academic-files}
+    sas-expiry-minutes: ${AZURE_STORAGE_SAS_EXPIRY_MINUTES:15}
+
+# Datalake de peticiones (guía "Guardar las transacciones del back en Parquet")
+datalake:
+  log:
+    service: estudiantes            # nombre con el que aparece en el datalake (partición service=)
+    raw-dir: ${LOG_RAW_DIR:}   # carpeta donde se escribe el JSONL; vacío = solo salida estándar
+    stdout: ${LOG_STDOUT:true}

@@ -1,0 +1,88 @@
+{
+  "_ayuda": "Por endpoint se declara QUÉ campos del cuerpo se pueden guardar. Todo lo demás se descarta. Si el endpoint no aparece, no se guarda ningún campo (cuerpo vacío). Las llaves usan la ruta normalizada (/api/students/{id}). Los endpoints de /api/auth/* nunca registran cuerpo desde el middleware.",
+  "max_body_chars": 4096,
+  "campos_prohibidos_siempre": [
+    "password",
+    "contrasena",
+    "clave",
+    "token",
+    "authorization",
+    "access_token",
+    "refresh_token",
+    "documento",
+    "cedula",
+    "correo",
+    "email",
+    "telefono"
+  ],
+  "pseudonimizar_campos": [
+    "usuario",
+    "username"
+  ],
+  "permitidos": {
+    "POST /api/auth/login": [],
+    "POST /api/auth/register": [],
+    "POST /api/enrollments": [
+      "studentId",
+      "courseId",
+      "period",
+      "status"
+    ],
+    "PUT /api/enrollments/{id}": [
+      "status",
+      "period"
+    ],
+    "DELETE /api/enrollments/{id}": [],
+    "POST /api/students": [
+      "programId"
+    ],
+    "PUT /api/students/{id}": [
+      "programId"
+    ],
+    "DELETE /api/students/{id}": [],
+    "POST /api/courses": [
+      "subjectId",
+      "teacherId",
+      "period",
+      "capacity"
+    ],
+    "PUT /api/courses/{id}": [
+      "subjectId",
+      "teacherId",
+      "period",
+      "capacity"
+    ],
+    "DELETE /api/courses/{id}": [],
+    "POST /api/subjects": [
+      "credits"
+    ],
+    "PUT /api/grades/{id}": [
+      "value"
+    ],
+    "POST /api/inscripciones": [
+      "estudianteId",
+      "cursoId"
+    ],
+    "POST /api/estudiantes": [
+      "programa",
+      "semestre"
+    ],
+    "PUT /api/estudiantes/{id}": [
+      "programa",
+      "semestre",
+      "estado"
+    ],
+    "DELETE /api/cursos/{id}": [],
+    "PUT /api/cursos/{id}": [
+      "estado",
+      "cupos"
+    ],
+    "POST /inscripciones": [
+      "estudianteId",
+      "cursoId"
+    ],
+    "POST /auth/login": [
+      "usuario"
+    ]
+  }
+}
